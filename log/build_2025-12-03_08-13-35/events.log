@@ -1,0 +1,1201 @@
+[0.000000] (-) TimerEvent: {}
+[0.000233] (mj_bridge) JobQueued: {'identifier': 'mj_bridge', 'dependencies': OrderedDict()}
+[0.000282] (panda_pick) JobQueued: {'identifier': 'panda_pick', 'dependencies': OrderedDict()}
+[0.000315] (smach) JobQueued: {'identifier': 'smach', 'dependencies': OrderedDict()}
+[0.000346] (smach_demo) JobQueued: {'identifier': 'smach_demo', 'dependencies': OrderedDict()}
+[0.000378] (smach_msgs) JobQueued: {'identifier': 'smach_msgs', 'dependencies': OrderedDict()}
+[0.000538] (smach_ros) JobQueued: {'identifier': 'smach_ros', 'dependencies': OrderedDict([('smach', '/home/aaa/robot/install/smach'), ('smach_msgs', '/home/aaa/robot/install/smach_msgs')])}
+[0.000594] (executive_smach) JobQueued: {'identifier': 'executive_smach', 'dependencies': OrderedDict([('smach', '/home/aaa/robot/install/smach'), ('smach_msgs', '/home/aaa/robot/install/smach_msgs'), ('smach_ros', '/home/aaa/robot/install/smach_ros')])}
+[0.000641] (smach) JobStarted: {'identifier': 'smach'}
+[0.057598] (smach_msgs) JobStarted: {'identifier': 'smach_msgs'}
+[0.097313] (-) TimerEvent: {}
+[0.197998] (-) TimerEvent: {}
+[0.301207] (-) TimerEvent: {}
+[0.401775] (-) TimerEvent: {}
+[0.505306] (-) TimerEvent: {}
+[0.605858] (-) TimerEvent: {}
+[0.707727] (-) TimerEvent: {}
+[0.796464] (smach_msgs) JobProgress: {'identifier': 'smach_msgs', 'progress': 'cmake'}
+[0.797040] (smach_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/aaa/robot/ros2_ws/executive_smach/smach_msgs', '-DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/smach_msgs'], 'cwd': '/home/aaa/robot/build/smach_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/smach_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[0.807821] (-) TimerEvent: {}
+[0.908104] (-) TimerEvent: {}
+[1.008548] (-) TimerEvent: {}
+[1.109197] (-) TimerEvent: {}
+[1.209668] (-) TimerEvent: {}
+[1.310133] (-) TimerEvent: {}
+[1.410854] (-) TimerEvent: {}
+[1.414847] (smach_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[1.513144] (-) TimerEvent: {}
+[1.613440] (-) TimerEvent: {}
+[1.713778] (-) TimerEvent: {}
+[1.724402] (smach_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.761071] (smach_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.813869] (-) TimerEvent: {}
+[1.914093] (-) TimerEvent: {}
+[2.014329] (-) TimerEvent: {}
+[2.033407] (smach_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.037610] (smach_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.037854] (smach_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.038599] (smach_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.043796] (smach_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.117168] (-) TimerEvent: {}
+[2.147743] (smach) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/smach', 'build', '--build-base', '/home/aaa/robot/build/smach/build', 'install', '--record', '/home/aaa/robot/build/smach/install.log', '--install-scripts', '$base/lib/smach', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aaa/robot/ros2_ws/executive_smach/smach', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'aaa', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/aaa', 'OLDPWD': '/home/aaa/robot/panda_demo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '80626', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'aaa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'aaa', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'MUJOCO_GL': 'osmesa', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VSGQG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/aaa/robot/build/smach', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/aaa/robot/build/smach/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs'}, 'shell': False}
+[2.217358] (-) TimerEvent: {}
+[2.317722] (-) TimerEvent: {}
+[2.340033] (smach_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.343158] (smach_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.343346] (smach_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.349110] (smach_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.375650] (smach_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.419507] (-) TimerEvent: {}
+[2.519716] (-) TimerEvent: {}
+[2.619947] (-) TimerEvent: {}
+[2.720186] (-) TimerEvent: {}
+[2.821145] (-) TimerEvent: {}
+[2.856207] (smach_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.885178] (smach) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[2.885334] (smach) StderrLine: {'line': b'  warnings.warn(\n'}
+[2.905180] (smach) StdoutLine: {'line': b'running egg_info\n'}
+[2.905471] (smach) StdoutLine: {'line': b'creating ../../../build/smach/smach.egg-info\n'}
+[2.905665] (smach) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/dist.py:157: UserWarning: newlines not allowed and will break in the future\n'}
+[2.905721] (smach) StdoutLine: {'line': b'writing ../../../build/smach/smach.egg-info/PKG-INFO\n'}
+[2.906169] (smach) StderrLine: {'line': b'  warnings.warn("newlines not allowed and will break in the future")\n'}
+[2.906196] (smach) StdoutLine: {'line': b'writing dependency_links to ../../../build/smach/smach.egg-info/dependency_links.txt\n'}
+[2.906219] (smach) StdoutLine: {'line': b'writing requirements to ../../../build/smach/smach.egg-info/requires.txt\n'}
+[2.906243] (smach) StdoutLine: {'line': b'writing top-level names to ../../../build/smach/smach.egg-info/top_level.txt\n'}
+[2.906265] (smach) StdoutLine: {'line': b"writing manifest file '../../../build/smach/smach.egg-info/SOURCES.txt'\n"}
+[2.913136] (smach) StdoutLine: {'line': b"reading manifest file '../../../build/smach/smach.egg-info/SOURCES.txt'\n"}
+[2.913473] (smach) StdoutLine: {'line': b"writing manifest file '../../../build/smach/smach.egg-info/SOURCES.txt'\n"}
+[2.913657] (smach) StdoutLine: {'line': b'running build\n'}
+[2.913684] (smach) StdoutLine: {'line': b'running build_py\n'}
+[2.916809] (smach) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach/build\n'}
+[2.916999] (smach) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach/build/lib\n'}
+[2.917035] (smach) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.917068] (smach) StdoutLine: {'line': b'copying smach/user_data.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.917103] (smach) StdoutLine: {'line': b'copying smach/log.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.917127] (smach) StdoutLine: {'line': b'copying smach/state.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.917604] (smach) StdoutLine: {'line': b'copying smach/concurrence.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.917634] (smach) StdoutLine: {'line': b'copying smach/container.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.920569] (smach) StdoutLine: {'line': b'copying smach/__init__.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.920737] (smach) StdoutLine: {'line': b'copying smach/exceptions.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.920773] (smach) StdoutLine: {'line': b'copying smach/sequence.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.920797] (smach) StdoutLine: {'line': b'copying smach/util.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.921118] (smach) StdoutLine: {'line': b'copying smach/iterator.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.921149] (-) TimerEvent: {}
+[2.921211] (smach) StdoutLine: {'line': b'copying smach/state_machine.py -> /home/aaa/robot/build/smach/build/lib/smach\n'}
+[2.921236] (smach) StdoutLine: {'line': b'running install\n'}
+[2.921322] (smach) StdoutLine: {'line': b'running install_lib\n'}
+[2.921723] (smach) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921761] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/user_data.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921795] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/log.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921820] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/state.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921859] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/concurrence.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921884] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/container.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921916] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/__init__.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921944] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/exceptions.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.921977] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/sequence.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.922014] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/util.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.922063] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/iterator.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.922088] (smach) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach/build/lib/smach/state_machine.py -> /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach\n'}
+[2.923226] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/user_data.py to user_data.cpython-310.pyc\n'}
+[2.925114] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/log.py to log.cpython-310.pyc\n'}
+[2.929130] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/state.py to state.cpython-310.pyc\n'}
+[2.929465] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/concurrence.py to concurrence.cpython-310.pyc\n'}
+[2.932195] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/container.py to container.cpython-310.pyc\n'}
+[2.941107] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/__init__.py to __init__.cpython-310.pyc\n'}
+[2.941161] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/exceptions.py to exceptions.cpython-310.pyc\n'}
+[2.941186] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/sequence.py to sequence.cpython-310.pyc\n'}
+[2.941209] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/util.py to util.cpython-310.pyc\n'}
+[2.941237] (smach) StderrLine: {'line': b'/home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/state_machine.py:77: SyntaxWarning: "is not" with a literal. Did you mean "!="?\n'}
+[2.941263] (smach) StderrLine: {'line': b'  return {k:v for (k, v) in self.__dict__.items() if k is not "_state_transitioning_lock"}\n'}
+[2.945667] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/iterator.py to iterator.cpython-310.pyc\n'}
+[2.945707] (smach) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach/state_machine.py to state_machine.cpython-310.pyc\n'}
+[2.945731] (smach) StdoutLine: {'line': b'running install_data\n'}
+[2.945754] (smach) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach/share/ament_index\n'}
+[2.945778] (smach) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach/share/ament_index/resource_index\n'}
+[2.945800] (smach) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach/share/ament_index/resource_index/packages\n'}
+[2.945832] (smach) StdoutLine: {'line': b'copying resource/smach -> /home/aaa/robot/install/smach/share/ament_index/resource_index/packages\n'}
+[2.945857] (smach) StdoutLine: {'line': b'copying package.xml -> /home/aaa/robot/install/smach/share/smach\n'}
+[2.945879] (smach) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.948781] (smach) StdoutLine: {'line': b'Copying ../../../build/smach/smach.egg-info to /home/aaa/robot/install/smach/lib/python3.10/site-packages/smach-3.0.3-py3.10.egg-info\n'}
+[2.948819] (smach) StdoutLine: {'line': b'running install_scripts\n'}
+[3.012347] (smach) StdoutLine: {'line': b"writing list of installed files to '/home/aaa/robot/build/smach/install.log'\n"}
+[3.021239] (-) TimerEvent: {}
+[3.121484] (-) TimerEvent: {}
+[3.141943] (smach) CommandEnded: {'returncode': 0}
+[3.153206] (smach) JobEnded: {'identifier': 'smach', 'rc': 0}
+[3.153573] (mj_bridge) JobStarted: {'identifier': 'mj_bridge'}
+[3.221569] (-) TimerEvent: {}
+[3.233724] (smach_msgs) StdoutLine: {'line': b'-- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)\n'}
+[3.321664] (-) TimerEvent: {}
+[3.384650] (smach_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[3.397917] (smach_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[3.411279] (smach_msgs) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[3.421747] (-) TimerEvent: {}
+[3.429217] (smach_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.485337] (smach_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.521845] (-) TimerEvent: {}
+[3.565253] (smach_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[3.607409] (smach_msgs) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[3.621946] (-) TimerEvent: {}
+[3.725154] (-) TimerEvent: {}
+[3.825518] (-) TimerEvent: {}
+[3.925891] (-) TimerEvent: {}
+[4.027336] (-) TimerEvent: {}
+[4.127620] (-) TimerEvent: {}
+[4.227839] (-) TimerEvent: {}
+[4.328151] (-) TimerEvent: {}
+[4.428373] (-) TimerEvent: {}
+[4.486500] (smach_msgs) StdoutLine: {'line': b'-- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)\n'}
+[4.493282] (smach_msgs) StdoutLine: {'line': b'-- Found ament_cmake_cpplint: 0.12.14 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)\n'}
+[4.509232] (smach_msgs) StdoutLine: {'line': b'-- Found ament_cmake_uncrustify: 0.12.14 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)\n'}
+[4.528453] (-) TimerEvent: {}
+[4.528688] (smach_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[4.628547] (-) TimerEvent: {}
+[4.728868] (-) TimerEvent: {}
+[4.833165] (-) TimerEvent: {}
+[4.933557] (-) TimerEvent: {}
+[5.034100] (-) TimerEvent: {}
+[5.134455] (-) TimerEvent: {}
+[5.153352] (mj_bridge) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/mj_bridge', 'build', '--build-base', '/home/aaa/robot/build/mj_bridge/build', 'install', '--record', '/home/aaa/robot/build/mj_bridge/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aaa/robot/ros2_ws/src/mj_bridge', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'aaa', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/aaa', 'OLDPWD': '/home/aaa/robot/panda_demo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '80626', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'aaa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'aaa', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'MUJOCO_GL': 'osmesa', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VSGQG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/aaa/robot/build/mj_bridge', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/aaa/robot/build/mj_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs'}, 'shell': False}
+[5.234551] (-) TimerEvent: {}
+[5.334901] (-) TimerEvent: {}
+[5.435371] (-) TimerEvent: {}
+[5.535750] (-) TimerEvent: {}
+[5.636066] (-) TimerEvent: {}
+[5.736506] (-) TimerEvent: {}
+[5.836844] (-) TimerEvent: {}
+[5.855262] (mj_bridge) StdoutLine: {'line': b'running egg_info\n'}
+[5.855881] (mj_bridge) StdoutLine: {'line': b'creating ../../../build/mj_bridge/mj_bridge.egg-info\n'}
+[5.856669] (mj_bridge) StdoutLine: {'line': b'writing ../../../build/mj_bridge/mj_bridge.egg-info/PKG-INFO\n'}
+[5.857116] (mj_bridge) StdoutLine: {'line': b'writing dependency_links to ../../../build/mj_bridge/mj_bridge.egg-info/dependency_links.txt\n'}
+[5.857403] (mj_bridge) StdoutLine: {'line': b'writing entry points to ../../../build/mj_bridge/mj_bridge.egg-info/entry_points.txt\n'}
+[5.857619] (mj_bridge) StdoutLine: {'line': b'writing requirements to ../../../build/mj_bridge/mj_bridge.egg-info/requires.txt\n'}
+[5.858825] (mj_bridge) StdoutLine: {'line': b'writing top-level names to ../../../build/mj_bridge/mj_bridge.egg-info/top_level.txt\n'}
+[5.859161] (mj_bridge) StdoutLine: {'line': b"writing manifest file '../../../build/mj_bridge/mj_bridge.egg-info/SOURCES.txt'\n"}
+[5.886497] (mj_bridge) StdoutLine: {'line': b"reading manifest file '../../../build/mj_bridge/mj_bridge.egg-info/SOURCES.txt'\n"}
+[5.886618] (mj_bridge) StdoutLine: {'line': b"writing manifest file '../../../build/mj_bridge/mj_bridge.egg-info/SOURCES.txt'\n"}
+[5.886647] (mj_bridge) StdoutLine: {'line': b'running build\n'}
+[5.886672] (mj_bridge) StdoutLine: {'line': b'running build_py\n'}
+[5.886697] (mj_bridge) StdoutLine: {'line': b'creating /home/aaa/robot/build/mj_bridge/build\n'}
+[5.886720] (mj_bridge) StdoutLine: {'line': b'creating /home/aaa/robot/build/mj_bridge/build/lib\n'}
+[5.886742] (mj_bridge) StdoutLine: {'line': b'creating /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.886763] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/pick1.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.899254] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/vlm_node2.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.901363] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/virtual_camera.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.901669] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/vlm_node.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.903341] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/__init__.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.903580] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/yolo_sam.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.904031] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/mj_bridge2.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.904318] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/mj_bridge3.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.904608] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/mj_bridge.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.904868] (mj_bridge) StdoutLine: {'line': b'copying mj_bridge/test_panda.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge\n'}
+[5.905602] (mj_bridge) StdoutLine: {'line': b'running install\n'}
+[5.909137] (mj_bridge) StdoutLine: {'line': b'running install_lib\n'}
+[5.913586] (mj_bridge) StdoutLine: {'line': b'creating /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.913848] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/pick1.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.914038] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/vlm_node2.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.914251] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/virtual_camera.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.915430] (smach_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.916546] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/vlm_node.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.916590] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/__init__.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.916616] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/yolo_sam.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.916639] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/mj_bridge2.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.916662] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/mj_bridge3.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.916684] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/mj_bridge.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.916709] (mj_bridge) StdoutLine: {'line': b'copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/test_panda.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge\n'}
+[5.916733] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/pick1.py to pick1.cpython-310.pyc\n'}
+[5.916755] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/vlm_node2.py to vlm_node2.cpython-310.pyc\n'}
+[5.916778] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/virtual_camera.py to virtual_camera.cpython-310.pyc\n'}
+[5.916800] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/vlm_node.py to vlm_node.cpython-310.pyc\n'}
+[5.925131] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/__init__.py to __init__.cpython-310.pyc\n'}
+[5.925175] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/yolo_sam.py to yolo_sam.cpython-310.pyc\n'}
+[5.925204] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/mj_bridge2.py to mj_bridge2.cpython-310.pyc\n'}
+[5.925227] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/mj_bridge3.py to mj_bridge3.cpython-310.pyc\n'}
+[5.925250] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/mj_bridge.py to mj_bridge.cpython-310.pyc\n'}
+[5.925996] (mj_bridge) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/test_panda.py to test_panda.cpython-310.pyc\n'}
+[5.926210] (mj_bridge) StdoutLine: {'line': b'running install_data\n'}
+[5.926399] (mj_bridge) StdoutLine: {'line': b'creating /home/aaa/robot/install/mj_bridge/share/ament_index\n'}
+[5.926586] (mj_bridge) StdoutLine: {'line': b'creating /home/aaa/robot/install/mj_bridge/share/ament_index/resource_index\n'}
+[5.926764] (mj_bridge) StdoutLine: {'line': b'creating /home/aaa/robot/install/mj_bridge/share/ament_index/resource_index/packages\n'}
+[5.926960] (mj_bridge) StdoutLine: {'line': b'copying resource/mj_bridge -> /home/aaa/robot/install/mj_bridge/share/ament_index/resource_index/packages\n'}
+[5.927248] (mj_bridge) StdoutLine: {'line': b'copying package.xml -> /home/aaa/robot/install/mj_bridge/share/mj_bridge\n'}
+[5.927523] (mj_bridge) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.932659] (mj_bridge) StdoutLine: {'line': b'Copying ../../../build/mj_bridge/mj_bridge.egg-info to /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge-0.0.0-py3.10.egg-info\n'}
+[5.936901] (-) TimerEvent: {}
+[5.937030] (mj_bridge) StdoutLine: {'line': b'running install_scripts\n'}
+[5.989186] (mj_bridge) StdoutLine: {'line': b'Installing mj_bridge script to /home/aaa/robot/install/mj_bridge/lib/mj_bridge\n'}
+[5.989723] (mj_bridge) StdoutLine: {'line': b'Installing pick_and_place script to /home/aaa/robot/install/mj_bridge/lib/mj_bridge\n'}
+[5.990200] (mj_bridge) StdoutLine: {'line': b"writing list of installed files to '/home/aaa/robot/build/mj_bridge/install.log'\n"}
+[6.036992] (-) TimerEvent: {}
+[6.087305] (mj_bridge) CommandEnded: {'returncode': 0}
+[6.089023] (mj_bridge) JobEnded: {'identifier': 'mj_bridge', 'rc': 0}
+[6.089460] (panda_pick) JobStarted: {'identifier': 'panda_pick'}
+[6.137117] (-) TimerEvent: {}
+[6.145263] (panda_pick) JobProgress: {'identifier': 'panda_pick', 'progress': 'cmake'}
+[6.145296] (panda_pick) Command: {'cmd': ['/usr/bin/cmake', '/home/aaa/robot/ros2_ws/src/panda_pick', '-DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/panda_pick'], 'cwd': '/home/aaa/robot/build/panda_pick', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/panda_pick'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[6.238267] (-) TimerEvent: {}
+[6.338702] (-) TimerEvent: {}
+[6.412711] (smach_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.415991] (panda_pick) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[6.438848] (-) TimerEvent: {}
+[6.536814] (smach_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[6.538914] (-) TimerEvent: {}
+[6.539166] (smach_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[6.639014] (-) TimerEvent: {}
+[6.662471] (panda_pick) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[6.682386] (panda_pick) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[6.683116] (smach_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[6.683198] (smach_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[6.683228] (smach_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[6.683252] (smach_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[6.739107] (-) TimerEvent: {}
+[6.762020] (smach_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[6.841173] (-) TimerEvent: {}
+[6.941461] (-) TimerEvent: {}
+[6.977578] (smach_msgs) StdoutLine: {'line': b'-- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)\n'}
+[6.995263] (smach_msgs) StdoutLine: {'line': b'-- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)\n'}
+[7.006816] (panda_pick) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[7.009454] (panda_pick) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[7.009828] (panda_pick) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[7.010216] (panda_pick) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[7.014006] (panda_pick) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[7.020768] (smach_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.043891] (-) TimerEvent: {}
+[7.045029] (smach_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[7.057190] (smach_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/aaa/robot/build/smach_msgs\n'}
+[7.065466] (smach_msgs) CommandEnded: {'returncode': 0}
+[7.065737] (smach_msgs) JobProgress: {'identifier': 'smach_msgs', 'progress': 'build'}
+[7.065751] (smach_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aaa/robot/build/smach_msgs', '--', '-j2', '-l2'], 'cwd': '/home/aaa/robot/build/smach_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/smach_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[7.144033] (-) TimerEvent: {}
+[7.244386] (-) TimerEvent: {}
+[7.299489] (smach_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[7.344452] (-) TimerEvent: {}
+[7.444716] (-) TimerEvent: {}
+[7.494209] (panda_pick) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[7.498110] (panda_pick) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[7.498266] (panda_pick) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[7.498530] (panda_pick) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[7.500673] (panda_pick) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[7.544800] (-) TimerEvent: {}
+[7.645158] (-) TimerEvent: {}
+[7.745588] (-) TimerEvent: {}
+[7.845919] (-) TimerEvent: {}
+[7.947474] (-) TimerEvent: {}
+[8.047944] (-) TimerEvent: {}
+[8.148265] (-) TimerEvent: {}
+[8.248592] (-) TimerEvent: {}
+[8.281847] (panda_pick) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[8.348681] (-) TimerEvent: {}
+[8.448984] (-) TimerEvent: {}
+[8.549334] (-) TimerEvent: {}
+[8.649683] (-) TimerEvent: {}
+[8.655704] (panda_pick) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[8.749785] (-) TimerEvent: {}
+[8.850135] (-) TimerEvent: {}
+[8.872481] (panda_pick) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[8.888256] (panda_pick) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[8.932557] (panda_pick) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[8.950244] (-) TimerEvent: {}
+[8.971460] (panda_pick) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[9.050335] (-) TimerEvent: {}
+[9.060189] (panda_pick) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[9.150428] (-) TimerEvent: {}
+[9.249332] (panda_pick) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[9.251630] (-) TimerEvent: {}
+[9.259421] (panda_pick) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[9.351738] (-) TimerEvent: {}
+[9.452078] (-) TimerEvent: {}
+[9.552426] (-) TimerEvent: {}
+[9.653159] (-) TimerEvent: {}
+[9.753414] (-) TimerEvent: {}
+[9.853717] (-) TimerEvent: {}
+[9.922096] (panda_pick) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[9.937546] (smach_msgs) StdoutLine: {'line': b'[  2%] Built target smach_msgs__cpp\n'}
+[9.953800] (-) TimerEvent: {}
+[10.025315] (smach_msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[10.051313] (panda_pick) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[10.054705] (-) TimerEvent: {}
+[10.154915] (-) TimerEvent: {}
+[10.255143] (-) TimerEvent: {}
+[10.255349] (panda_pick) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.322789] (panda_pick) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[10.355234] (-) TimerEvent: {}
+[10.456533] (-) TimerEvent: {}
+[10.556784] (-) TimerEvent: {}
+[10.660407] (-) TimerEvent: {}
+[10.725469] (panda_pick) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[10.725807] (panda_pick) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[10.760504] (-) TimerEvent: {}
+[10.860815] (-) TimerEvent: {}
+[10.962250] (-) TimerEvent: {}
+[11.062578] (-) TimerEvent: {}
+[11.095526] (panda_pick) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[11.096169] (panda_pick) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[11.162662] (-) TimerEvent: {}
+[11.262953] (-) TimerEvent: {}
+[11.331657] (panda_pick) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[11.363046] (-) TimerEvent: {}
+[11.422457] (panda_pick) StdoutLine: {'line': b'-- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)\n'}
+[11.463193] (-) TimerEvent: {}
+[11.561922] (panda_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread \n'}
+[11.565114] (-) TimerEvent: {}
+[11.668966] (-) TimerEvent: {}
+[11.769313] (-) TimerEvent: {}
+[11.870794] (-) TimerEvent: {}
+[11.971117] (-) TimerEvent: {}
+[12.071462] (-) TimerEvent: {}
+[12.161582] (smach_msgs) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_c.dir/rosidl_generator_c/smach_msgs/msg/detail/smach_container_initial_status_cmd__functions.c.o\x1b[0m\n'}
+[12.171529] (-) TimerEvent: {}
+[12.271782] (-) TimerEvent: {}
+[12.273218] (panda_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread \n'}
+[12.367984] (smach_msgs) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_c.dir/rosidl_generator_c/smach_msgs/msg/detail/smach_container_structure__functions.c.o\x1b[0m\n'}
+[12.371860] (-) TimerEvent: {}
+[12.472102] (-) TimerEvent: {}
+[12.501258] (panda_pick) StdoutLine: {'line': b'-- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)\n'}
+[12.544693] (panda_pick) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 16.0.15 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)\n'}
+[12.567645] (smach_msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_c.dir/rosidl_generator_c/smach_msgs/msg/detail/smach_container_status__functions.c.o\x1b[0m\n'}
+[12.572170] (-) TimerEvent: {}
+[12.612295] (panda_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem \n'}
+[12.672285] (-) TimerEvent: {}
+[12.772588] (-) TimerEvent: {}
+[12.791481] (smach_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32m\x1b[1mLinking C shared library libsmach_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[12.872687] (-) TimerEvent: {}
+[12.928900] (smach_msgs) StdoutLine: {'line': b'[ 12%] Built target smach_msgs__rosidl_generator_c\n'}
+[12.972784] (-) TimerEvent: {}
+[13.073163] (-) TimerEvent: {}
+[13.073426] (smach_msgs) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_smach_msgs\n'}
+[13.142711] (panda_pick) StdoutLine: {'line': b'-- library: /usr/lib/aarch64-linux-gnu/libcurl.so\n'}
+[13.145773] (smach_msgs) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[13.173162] (-) TimerEvent: {}
+[13.274779] (-) TimerEvent: {}
+[13.294291] (panda_pick) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[13.294611] (panda_pick) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[13.374889] (-) TimerEvent: {}
+[13.475289] (-) TimerEvent: {}
+[13.575674] (-) TimerEvent: {}
+[13.676015] (-) TimerEvent: {}
+[13.776334] (-) TimerEvent: {}
+[13.873237] (panda_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono \n'}
+[13.876396] (-) TimerEvent: {}
+[13.962292] (panda_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options \n'}
+[13.976478] (-) TimerEvent: {}
+[14.055865] (panda_pick) StdoutLine: {'line': b'-- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread \n'}
+[14.076578] (-) TimerEvent: {}
+[14.176879] (-) TimerEvent: {}
+[14.253376] (smach_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/smach_msgs/msg/smach_container_initial_status_cmd__type_support.cpp.o\x1b[0m\n'}
+[14.276979] (-) TimerEvent: {}
+[14.377320] (-) TimerEvent: {}
+[14.448105] (panda_pick) StdoutLine: {'line': b'-- Configuring done\n'}
+[14.477527] (-) TimerEvent: {}
+[14.542417] (panda_pick) StdoutLine: {'line': b'-- Generating done\n'}
+[14.570834] (panda_pick) StdoutLine: {'line': b'-- Build files have been written to: /home/aaa/robot/build/panda_pick\n'}
+[14.577588] (-) TimerEvent: {}
+[14.640363] (panda_pick) CommandEnded: {'returncode': 0}
+[14.640668] (panda_pick) JobProgress: {'identifier': 'panda_pick', 'progress': 'build'}
+[14.640685] (panda_pick) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aaa/robot/build/panda_pick', '--', '-j2', '-l2'], 'cwd': '/home/aaa/robot/build/panda_pick', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/panda_pick'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[14.677743] (-) TimerEvent: {}
+[14.778328] (-) TimerEvent: {}
+[14.879399] (-) TimerEvent: {}
+[14.946472] (panda_pick) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/pick_and_place_node.dir/src/pick_and_place.cpp.o\x1b[0m\n'}
+[14.979501] (-) TimerEvent: {}
+[15.067832] (smach_msgs) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/smach_msgs/msg/smach_container_structure__type_support.cpp.o\x1b[0m\n'}
+[15.079592] (-) TimerEvent: {}
+[15.179926] (-) TimerEvent: {}
+[15.280266] (-) TimerEvent: {}
+[15.380700] (-) TimerEvent: {}
+[15.481077] (-) TimerEvent: {}
+[15.581630] (-) TimerEvent: {}
+[15.682163] (-) TimerEvent: {}
+[15.782470] (-) TimerEvent: {}
+[15.882823] (-) TimerEvent: {}
+[15.927454] (smach_msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/smach_msgs/msg/smach_container_status__type_support.cpp.o\x1b[0m\n'}
+[15.982924] (-) TimerEvent: {}
+[16.085161] (-) TimerEvent: {}
+[16.185564] (-) TimerEvent: {}
+[16.285983] (-) TimerEvent: {}
+[16.387421] (-) TimerEvent: {}
+[16.488388] (-) TimerEvent: {}
+[16.589154] (-) TimerEvent: {}
+[16.690604] (-) TimerEvent: {}
+[16.790952] (-) TimerEvent: {}
+[16.891332] (-) TimerEvent: {}
+[16.987877] (smach_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32m\x1b[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[16.991386] (-) TimerEvent: {}
+[17.079019] (smach_msgs) StdoutLine: {'line': b'[ 23%] Built target smach_msgs__rosidl_typesupport_cpp\n'}
+[17.083763] (smach_msgs) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[17.091476] (-) TimerEvent: {}
+[17.191684] (-) TimerEvent: {}
+[17.291944] (-) TimerEvent: {}
+[17.392222] (-) TimerEvent: {}
+[17.492552] (-) TimerEvent: {}
+[17.592972] (-) TimerEvent: {}
+[17.693287] (-) TimerEvent: {}
+[17.793689] (-) TimerEvent: {}
+[17.901170] (-) TimerEvent: {}
+[18.005156] (-) TimerEvent: {}
+[18.105489] (-) TimerEvent: {}
+[18.209169] (-) TimerEvent: {}
+[18.313147] (-) TimerEvent: {}
+[18.369742] (smach_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support_c.cpp.o\x1b[0m\n'}
+[18.425172] (-) TimerEvent: {}
+[18.525651] (-) TimerEvent: {}
+[18.626041] (-) TimerEvent: {}
+[18.730198] (-) TimerEvent: {}
+[18.830556] (-) TimerEvent: {}
+[18.930848] (-) TimerEvent: {}
+[19.031191] (-) TimerEvent: {}
+[19.134515] (-) TimerEvent: {}
+[19.234888] (-) TimerEvent: {}
+[19.335226] (-) TimerEvent: {}
+[19.371457] (smach_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/smach_msgs/msg/detail/smach_container_structure__type_support_c.cpp.o\x1b[0m\n'}
+[19.435331] (-) TimerEvent: {}
+[19.535679] (-) TimerEvent: {}
+[19.635969] (-) TimerEvent: {}
+[19.736216] (-) TimerEvent: {}
+[19.836462] (-) TimerEvent: {}
+[19.936749] (-) TimerEvent: {}
+[20.037042] (-) TimerEvent: {}
+[20.137372] (-) TimerEvent: {}
+[20.237821] (-) TimerEvent: {}
+[20.338085] (-) TimerEvent: {}
+[20.438364] (-) TimerEvent: {}
+[20.517717] (smach_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/smach_msgs/msg/detail/smach_container_status__type_support_c.cpp.o\x1b[0m\n'}
+[20.538472] (-) TimerEvent: {}
+[20.638725] (-) TimerEvent: {}
+[20.739069] (-) TimerEvent: {}
+[20.839344] (-) TimerEvent: {}
+[20.939644] (-) TimerEvent: {}
+[21.039923] (-) TimerEvent: {}
+[21.140240] (-) TimerEvent: {}
+[21.240657] (-) TimerEvent: {}
+[21.340915] (-) TimerEvent: {}
+[21.441187] (-) TimerEvent: {}
+[21.541605] (-) TimerEvent: {}
+[21.645163] (-) TimerEvent: {}
+[21.664422] (smach_msgs) StdoutLine: {'line': b'[ 34%] \x1b[32m\x1b[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[21.745263] (-) TimerEvent: {}
+[21.841698] (smach_msgs) StdoutLine: {'line': b'[ 34%] Built target smach_msgs__rosidl_typesupport_fastrtps_c\n'}
+[21.845333] (-) TimerEvent: {}
+[21.928526] (smach_msgs) StdoutLine: {'line': b'[ 36%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[21.945417] (-) TimerEvent: {}
+[22.046461] (-) TimerEvent: {}
+[22.146727] (-) TimerEvent: {}
+[22.247059] (-) TimerEvent: {}
+[22.347312] (-) TimerEvent: {}
+[22.447572] (-) TimerEvent: {}
+[22.547843] (-) TimerEvent: {}
+[22.648122] (-) TimerEvent: {}
+[22.749884] (-) TimerEvent: {}
+[22.850127] (-) TimerEvent: {}
+[22.950379] (-) TimerEvent: {}
+[23.053153] (-) TimerEvent: {}
+[23.153429] (-) TimerEvent: {}
+[23.257238] (-) TimerEvent: {}
+[23.309257] (smach_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/smach_msgs/msg/detail/dds_fastrtps/smach_container_initial_status_cmd__type_support.cpp.o\x1b[0m\n'}
+[23.357362] (-) TimerEvent: {}
+[23.465858] (-) TimerEvent: {}
+[23.566223] (-) TimerEvent: {}
+[23.666589] (-) TimerEvent: {}
+[23.766947] (-) TimerEvent: {}
+[23.869187] (-) TimerEvent: {}
+[23.969738] (-) TimerEvent: {}
+[24.070258] (-) TimerEvent: {}
+[24.170642] (-) TimerEvent: {}
+[24.270932] (-) TimerEvent: {}
+[24.373180] (-) TimerEvent: {}
+[24.473668] (-) TimerEvent: {}
+[24.574122] (-) TimerEvent: {}
+[24.674555] (-) TimerEvent: {}
+[24.774841] (-) TimerEvent: {}
+[24.875126] (-) TimerEvent: {}
+[24.975415] (-) TimerEvent: {}
+[25.075734] (-) TimerEvent: {}
+[25.164819] (smach_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/smach_msgs/msg/detail/dds_fastrtps/smach_container_structure__type_support.cpp.o\x1b[0m\n'}
+[25.175935] (-) TimerEvent: {}
+[25.277006] (-) TimerEvent: {}
+[25.377664] (-) TimerEvent: {}
+[25.478296] (-) TimerEvent: {}
+[25.580847] (-) TimerEvent: {}
+[25.681278] (-) TimerEvent: {}
+[25.781672] (-) TimerEvent: {}
+[25.882067] (-) TimerEvent: {}
+[25.985157] (-) TimerEvent: {}
+[26.085547] (-) TimerEvent: {}
+[26.186017] (-) TimerEvent: {}
+[26.286580] (-) TimerEvent: {}
+[26.386953] (-) TimerEvent: {}
+[26.487346] (-) TimerEvent: {}
+[26.589041] (-) TimerEvent: {}
+[26.675539] (smach_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/smach_msgs/msg/detail/dds_fastrtps/smach_container_status__type_support.cpp.o\x1b[0m\n'}
+[26.689162] (-) TimerEvent: {}
+[26.789539] (-) TimerEvent: {}
+[26.889887] (-) TimerEvent: {}
+[26.990273] (-) TimerEvent: {}
+[27.090602] (-) TimerEvent: {}
+[27.191143] (-) TimerEvent: {}
+[27.291513] (-) TimerEvent: {}
+[27.391922] (-) TimerEvent: {}
+[27.492356] (-) TimerEvent: {}
+[27.592719] (-) TimerEvent: {}
+[27.693163] (-) TimerEvent: {}
+[27.793582] (-) TimerEvent: {}
+[27.893981] (-) TimerEvent: {}
+[27.994354] (-) TimerEvent: {}
+[28.000531] (smach_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32m\x1b[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[28.094459] (-) TimerEvent: {}
+[28.194844] (-) TimerEvent: {}
+[28.295223] (-) TimerEvent: {}
+[28.299375] (smach_msgs) StdoutLine: {'line': b'[ 44%] Built target smach_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[28.369212] (smach_msgs) StdoutLine: {'line': b'[ 46%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[28.395325] (-) TimerEvent: {}
+[28.495697] (-) TimerEvent: {}
+[28.596057] (-) TimerEvent: {}
+[28.696468] (-) TimerEvent: {}
+[28.796851] (-) TimerEvent: {}
+[28.897240] (-) TimerEvent: {}
+[28.997585] (-) TimerEvent: {}
+[29.097953] (-) TimerEvent: {}
+[29.199131] (-) TimerEvent: {}
+[29.299440] (-) TimerEvent: {}
+[29.401171] (-) TimerEvent: {}
+[29.501526] (-) TimerEvent: {}
+[29.602544] (-) TimerEvent: {}
+[29.673449] (smach_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.c.o\x1b[0m\n'}
+[29.702974] (-) TimerEvent: {}
+[29.803437] (-) TimerEvent: {}
+[29.863214] (smach_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/smach_msgs/msg/detail/smach_container_structure__type_support.c.o\x1b[0m\n'}
+[29.903532] (-) TimerEvent: {}
+[30.003840] (-) TimerEvent: {}
+[30.049337] (smach_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/smach_msgs/msg/detail/smach_container_status__type_support.c.o\x1b[0m\n'}
+[30.103975] (-) TimerEvent: {}
+[30.204364] (-) TimerEvent: {}
+[30.269420] (smach_msgs) StdoutLine: {'line': b'[ 55%] \x1b[32m\x1b[1mLinking C shared library libsmach_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[30.304451] (-) TimerEvent: {}
+[30.404803] (-) TimerEvent: {}
+[30.419038] (smach_msgs) StdoutLine: {'line': b'[ 55%] Built target smach_msgs__rosidl_typesupport_introspection_c\n'}
+[30.470984] (smach_msgs) StdoutLine: {'line': b'[ 57%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[30.504906] (-) TimerEvent: {}
+[30.605275] (-) TimerEvent: {}
+[30.705695] (-) TimerEvent: {}
+[30.806253] (-) TimerEvent: {}
+[30.906715] (-) TimerEvent: {}
+[31.007211] (-) TimerEvent: {}
+[31.107618] (-) TimerEvent: {}
+[31.208009] (-) TimerEvent: {}
+[31.308482] (-) TimerEvent: {}
+[31.408996] (-) TimerEvent: {}
+[31.509426] (-) TimerEvent: {}
+[31.609849] (-) TimerEvent: {}
+[31.710839] (-) TimerEvent: {}
+[31.813408] (-) TimerEvent: {}
+[31.914178] (-) TimerEvent: {}
+[32.014666] (-) TimerEvent: {}
+[32.115197] (-) TimerEvent: {}
+[32.215634] (-) TimerEvent: {}
+[32.316129] (-) TimerEvent: {}
+[32.384185] (smach_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/smach_msgs/msg/smach_container_initial_status_cmd__type_support.cpp.o\x1b[0m\n'}
+[32.416243] (-) TimerEvent: {}
+[32.516819] (-) TimerEvent: {}
+[32.617672] (-) TimerEvent: {}
+[32.701430] (smach_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/smach_msgs/msg/smach_container_structure__type_support.cpp.o\x1b[0m\n'}
+[32.717787] (-) TimerEvent: {}
+[32.818337] (-) TimerEvent: {}
+[32.907273] (smach_msgs) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/smach_msgs/msg/smach_container_status__type_support.cpp.o\x1b[0m\n'}
+[32.918447] (-) TimerEvent: {}
+[33.018911] (-) TimerEvent: {}
+[33.112803] (smach_msgs) StdoutLine: {'line': b'[ 65%] \x1b[32m\x1b[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[33.119010] (-) TimerEvent: {}
+[33.219959] (-) TimerEvent: {}
+[33.320453] (-) TimerEvent: {}
+[33.421066] (-) TimerEvent: {}
+[33.428167] (smach_msgs) StdoutLine: {'line': b'[ 65%] Built target smach_msgs__rosidl_typesupport_c\n'}
+[33.480689] (smach_msgs) StdoutLine: {'line': b'[ 68%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[33.521196] (-) TimerEvent: {}
+[33.621462] (-) TimerEvent: {}
+[33.721735] (-) TimerEvent: {}
+[33.822019] (-) TimerEvent: {}
+[33.922281] (-) TimerEvent: {}
+[34.032940] (-) TimerEvent: {}
+[34.133245] (-) TimerEvent: {}
+[34.233513] (-) TimerEvent: {}
+[34.333787] (-) TimerEvent: {}
+[34.434027] (-) TimerEvent: {}
+[34.534295] (-) TimerEvent: {}
+[34.634563] (-) TimerEvent: {}
+[34.734835] (-) TimerEvent: {}
+[34.841221] (-) TimerEvent: {}
+[34.941533] (-) TimerEvent: {}
+[35.041919] (-) TimerEvent: {}
+[35.142210] (-) TimerEvent: {}
+[35.242554] (-) TimerEvent: {}
+[35.292751] (smach_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.cpp.o\x1b[0m\n'}
+[35.342721] (-) TimerEvent: {}
+[35.443151] (-) TimerEvent: {}
+[35.543541] (-) TimerEvent: {}
+[35.643786] (-) TimerEvent: {}
+[35.744054] (-) TimerEvent: {}
+[35.844346] (-) TimerEvent: {}
+[35.944744] (-) TimerEvent: {}
+[36.045105] (-) TimerEvent: {}
+[36.148710] (-) TimerEvent: {}
+[36.249006] (-) TimerEvent: {}
+[36.357609] (-) TimerEvent: {}
+[36.457868] (-) TimerEvent: {}
+[36.558131] (-) TimerEvent: {}
+[36.658474] (-) TimerEvent: {}
+[36.758864] (-) TimerEvent: {}
+[36.859229] (-) TimerEvent: {}
+[36.959540] (-) TimerEvent: {}
+[37.059871] (-) TimerEvent: {}
+[37.160159] (-) TimerEvent: {}
+[37.260442] (-) TimerEvent: {}
+[37.365164] (-) TimerEvent: {}
+[37.465436] (-) TimerEvent: {}
+[37.565682] (-) TimerEvent: {}
+[37.600542] (smach_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/smach_msgs/msg/detail/smach_container_structure__type_support.cpp.o\x1b[0m\n'}
+[37.665784] (-) TimerEvent: {}
+[37.766263] (-) TimerEvent: {}
+[37.866787] (-) TimerEvent: {}
+[37.967168] (-) TimerEvent: {}
+[38.067575] (-) TimerEvent: {}
+[38.168007] (-) TimerEvent: {}
+[38.268460] (-) TimerEvent: {}
+[38.368869] (-) TimerEvent: {}
+[38.469330] (-) TimerEvent: {}
+[38.569769] (-) TimerEvent: {}
+[38.673166] (-) TimerEvent: {}
+[38.773869] (-) TimerEvent: {}
+[38.874568] (-) TimerEvent: {}
+[38.975339] (-) TimerEvent: {}
+[39.075597] (-) TimerEvent: {}
+[39.155593] (smach_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/smach_msgs/msg/detail/smach_container_status__type_support.cpp.o\x1b[0m\n'}
+[39.175669] (-) TimerEvent: {}
+[39.275896] (-) TimerEvent: {}
+[39.376171] (-) TimerEvent: {}
+[39.476499] (-) TimerEvent: {}
+[39.576823] (-) TimerEvent: {}
+[39.677082] (-) TimerEvent: {}
+[39.777407] (-) TimerEvent: {}
+[39.883661] (-) TimerEvent: {}
+[39.984124] (-) TimerEvent: {}
+[40.084432] (-) TimerEvent: {}
+[40.184819] (-) TimerEvent: {}
+[40.285147] (-) TimerEvent: {}
+[40.385408] (-) TimerEvent: {}
+[40.449237] (smach_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[40.485520] (-) TimerEvent: {}
+[40.585868] (-) TimerEvent: {}
+[40.686219] (-) TimerEvent: {}
+[40.786761] (-) TimerEvent: {}
+[40.835200] (smach_msgs) StdoutLine: {'line': b'[ 76%] Built target smach_msgs__rosidl_typesupport_introspection_cpp\n'}
+[40.889140] (-) TimerEvent: {}
+[40.989425] (-) TimerEvent: {}
+[41.089739] (-) TimerEvent: {}
+[41.190073] (-) TimerEvent: {}
+[41.290425] (-) TimerEvent: {}
+[41.390682] (-) TimerEvent: {}
+[41.493172] (-) TimerEvent: {}
+[41.571126] (smach_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[41.571873] (smach_msgs) StdoutLine: {'line': b'creating smach_msgs.egg-info\n'}
+[41.572095] (smach_msgs) StdoutLine: {'line': b'writing smach_msgs.egg-info/PKG-INFO\n'}
+[41.572273] (smach_msgs) StdoutLine: {'line': b'writing dependency_links to smach_msgs.egg-info/dependency_links.txt\n'}
+[41.572430] (smach_msgs) StdoutLine: {'line': b'writing top-level names to smach_msgs.egg-info/top_level.txt\n'}
+[41.572618] (smach_msgs) StdoutLine: {'line': b"writing manifest file 'smach_msgs.egg-info/SOURCES.txt'\n"}
+[41.576556] (smach_msgs) StdoutLine: {'line': b"reading manifest file 'smach_msgs.egg-info/SOURCES.txt'\n"}
+[41.576903] (smach_msgs) StdoutLine: {'line': b"writing manifest file 'smach_msgs.egg-info/SOURCES.txt'\n"}
+[41.596212] (-) TimerEvent: {}
+[41.669752] (smach_msgs) StdoutLine: {'line': b'[ 76%] Built target ament_cmake_python_build_smach_msgs_egg\n'}
+[41.679379] (smach_msgs) StdoutLine: {'line': b'[ 76%] Built target smach_msgs\n'}
+[41.696307] (-) TimerEvent: {}
+[41.797241] (-) TimerEvent: {}
+[41.798504] (smach_msgs) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[41.897329] (-) TimerEvent: {}
+[41.997789] (-) TimerEvent: {}
+[42.098112] (-) TimerEvent: {}
+[42.198427] (-) TimerEvent: {}
+[42.298766] (-) TimerEvent: {}
+[42.399417] (-) TimerEvent: {}
+[42.499940] (-) TimerEvent: {}
+[42.600271] (-) TimerEvent: {}
+[42.700620] (-) TimerEvent: {}
+[42.801061] (-) TimerEvent: {}
+[42.901393] (-) TimerEvent: {}
+[43.001740] (-) TimerEvent: {}
+[43.102081] (-) TimerEvent: {}
+[43.202424] (-) TimerEvent: {}
+[43.302750] (-) TimerEvent: {}
+[43.403355] (-) TimerEvent: {}
+[43.505061] (-) TimerEvent: {}
+[43.588579] (smach_msgs) StdoutLine: {'line': b'[ 78%] Built target smach_msgs__py\n'}
+[43.605231] (-) TimerEvent: {}
+[43.705570] (-) TimerEvent: {}
+[43.793427] (smach_msgs) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_py.dir/rosidl_generator_py/smach_msgs/msg/_smach_container_initial_status_cmd_s.c.o\x1b[0m\n'}
+[43.805637] (-) TimerEvent: {}
+[43.906009] (-) TimerEvent: {}
+[44.006624] (-) TimerEvent: {}
+[44.107015] (-) TimerEvent: {}
+[44.177829] (smach_msgs) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_py.dir/rosidl_generator_py/smach_msgs/msg/_smach_container_structure_s.c.o\x1b[0m\n'}
+[44.207112] (-) TimerEvent: {}
+[44.307489] (-) TimerEvent: {}
+[44.407851] (-) TimerEvent: {}
+[44.485399] (smach_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_py.dir/rosidl_generator_py/smach_msgs/msg/_smach_container_status_s.c.o\x1b[0m\n'}
+[44.507946] (-) TimerEvent: {}
+[44.608662] (-) TimerEvent: {}
+[44.713247] (-) TimerEvent: {}
+[44.813581] (-) TimerEvent: {}
+[44.870599] (smach_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/smach_msgs/libsmach_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[44.913706] (-) TimerEvent: {}
+[45.014325] (-) TimerEvent: {}
+[45.093547] (smach_msgs) StdoutLine: {'line': b'[ 87%] Built target smach_msgs__rosidl_generator_py\n'}
+[45.114403] (-) TimerEvent: {}
+[45.196258] (smach_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[45.214499] (-) TimerEvent: {}
+[45.314800] (-) TimerEvent: {}
+[45.415170] (-) TimerEvent: {}
+[45.515533] (-) TimerEvent: {}
+[45.541517] (smach_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[45.615636] (-) TimerEvent: {}
+[45.715985] (-) TimerEvent: {}
+[45.741580] (smach_msgs) StdoutLine: {'line': b'[ 91%] Built target smach_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[45.816090] (-) TimerEvent: {}
+[45.892777] (smach_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[45.916189] (-) TimerEvent: {}
+[46.021474] (-) TimerEvent: {}
+[46.121806] (-) TimerEvent: {}
+[46.200829] (smach_msgs) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[46.221903] (-) TimerEvent: {}
+[46.322224] (-) TimerEvent: {}
+[46.328794] (smach_msgs) StdoutLine: {'line': b'[ 95%] Built target smach_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[46.422323] (-) TimerEvent: {}
+[46.456278] (smach_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[46.522424] (-) TimerEvent: {}
+[46.622752] (-) TimerEvent: {}
+[46.723048] (-) TimerEvent: {}
+[46.782133] (smach_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[46.792289] (panda_pick) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable pick_and_place_node\x1b[0m\n'}
+[46.825142] (-) TimerEvent: {}
+[46.925451] (-) TimerEvent: {}
+[46.954551] (smach_msgs) StdoutLine: {'line': b'[100%] Built target smach_msgs__rosidl_typesupport_c__pyext\n'}
+[47.010523] (smach_msgs) CommandEnded: {'returncode': 0}
+[47.022846] (smach_msgs) JobProgress: {'identifier': 'smach_msgs', 'progress': 'install'}
+[47.025512] (-) TimerEvent: {}
+[47.072913] (smach_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aaa/robot/build/smach_msgs'], 'cwd': '/home/aaa/robot/build/smach_msgs', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/smach_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[47.107459] (smach_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[47.108026] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/rosidl_interfaces/smach_msgs\n'}
+[47.108279] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs\n'}
+[47.108367] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg\n'}
+[47.108392] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_initial_status_cmd.h\n'}
+[47.108933] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_status.h\n'}
+[47.108964] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_structure.h\n'}
+[47.109187] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail\n'}
+[47.109240] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.h\n'}
+[47.109276] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__functions.h\n'}
+[47.109323] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__functions.h\n'}
+[47.109375] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__functions.c\n'}
+[47.109686] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.h\n'}
+[47.109728] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.h\n'}
+[47.109784] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__struct.h\n'}
+[47.109822] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__struct.h\n'}
+[47.109861] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__functions.c\n'}
+[47.109994] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__struct.h\n'}
+[47.110056] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__functions.h\n'}
+[47.110387] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__functions.c\n'}
+[47.110420] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[47.110485] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/library_path.sh\n'}
+[47.111105] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/library_path.dsv\n'}
+[47.111677] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_c.so\n'}
+[47.113267] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_c.so" to ""\n'}
+[47.113325] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs\n'}
+[47.113354] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg\n'}
+[47.113415] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[47.113441] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail\n'}
+[47.113462] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_fastrtps_c.h\n'}
+[47.113794] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_fastrtps_c.h\n'}
+[47.114444] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_fastrtps_c.h\n'}
+[47.114663] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[47.114835] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[47.114886] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs\n'}
+[47.114919] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg\n'}
+[47.114950] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_structure.hpp\n'}
+[47.115396] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[47.115651] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_initial_status_cmd.hpp\n'}
+[47.116262] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail\n'}
+[47.116307] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__traits.hpp\n'}
+[47.116556] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.hpp\n'}
+[47.116826] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__traits.hpp\n'}
+[47.117073] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.hpp\n'}
+[47.118840] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__struct.hpp\n'}
+[47.118909] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__builder.hpp\n'}
+[47.121392] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__builder.hpp\n'}
+[47.121586] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__struct.hpp\n'}
+[47.121660] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__traits.hpp\n'}
+[47.121733] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__builder.hpp\n'}
+[47.121916] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__struct.hpp\n'}
+[47.121972] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.hpp\n'}
+[47.125184] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_status.hpp\n'}
+[47.125467] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs\n'}
+[47.125513] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg\n'}
+[47.125553] (-) TimerEvent: {}
+[47.125650] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[47.125680] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail\n'}
+[47.125702] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/dds_fastrtps\n'}
+[47.125724] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[47.125746] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[47.126141] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[47.126204] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[47.126448] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[47.126512] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs\n'}
+[47.126541] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg\n'}
+[47.126585] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[47.126632] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail\n'}
+[47.126655] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_introspection_c.h\n'}
+[47.126688] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.c\n'}
+[47.126718] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.c\n'}
+[47.126761] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_introspection_c.h\n'}
+[47.126798] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.c\n'}
+[47.126849] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_introspection_c.h\n'}
+[47.126903] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_c.so\n'}
+[47.127060] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[47.127097] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_c.so\n'}
+[47.127231] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_c.so" to ""\n'}
+[47.127284] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs\n'}
+[47.127313] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg\n'}
+[47.127342] (smach_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail\n'}
+[47.127371] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_introspection_cpp.hpp\n'}
+[47.127417] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.cpp\n'}
+[47.127477] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.cpp\n'}
+[47.127519] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_introspection_cpp.hpp\n'}
+[47.127558] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.cpp\n'}
+[47.127603] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_introspection_cpp.hpp\n'}
+[47.127664] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[47.127883] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[47.127926] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_cpp.so\n'}
+[47.128298] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[47.128342] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/pythonpath.sh\n'}
+[47.128573] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/pythonpath.dsv\n'}
+[47.128753] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info\n'}
+[47.128812] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/top_level.txt\n'}
+[47.129623] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/PKG-INFO\n'}
+[47.129666] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/dependency_links.txt\n'}
+[47.129701] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/SOURCES.txt\n'}
+[47.129744] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs\n'}
+[47.129999] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[47.130070] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[47.130125] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/__init__.py\n'}
+[47.130170] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[47.130220] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[47.130294] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[47.130346] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg\n'}
+[47.131725] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_initial_status_cmd_s.c\n'}
+[47.131776] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_status.py\n'}
+[47.131826] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_status_s.c\n'}
+[47.132371] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_structure_s.c\n'}
+[47.132414] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_structure.py\n'}
+[47.132971] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_initial_status_cmd.py\n'}
+[47.135292] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/__init__.py\n'}
+[47.135631] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/libsmach_msgs__rosidl_generator_py.so\n'}
+[47.135730] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[47.225650] (-) TimerEvent: {}
+[47.282739] (smach_msgs) StdoutLine: {'line': b"Listing '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs'...\n"}
+[47.282878] (smach_msgs) StdoutLine: {'line': b"Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/__init__.py'...\n"}
+[47.282916] (smach_msgs) StdoutLine: {'line': b"Listing '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg'...\n"}
+[47.282942] (smach_msgs) StdoutLine: {'line': b"Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/__init__.py'...\n"}
+[47.282965] (smach_msgs) StdoutLine: {'line': b"Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_initial_status_cmd.py'...\n"}
+[47.282989] (smach_msgs) StdoutLine: {'line': b"Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_status.py'...\n"}
+[47.283013] (smach_msgs) StdoutLine: {'line': b"Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_structure.py'...\n"}
+[47.308801] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[47.309105] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[47.309138] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[47.309163] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[47.309333] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[47.309365] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[47.309393] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_py.so\n'}
+[47.309548] (smach_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_py.so" to ""\n'}
+[47.309602] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerInitialStatusCmd.idl\n'}
+[47.309691] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStructure.idl\n'}
+[47.309716] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStatus.idl\n'}
+[47.310659] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerInitialStatusCmd.msg\n'}
+[47.310707] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStructure.msg\n'}
+[47.310780] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStatus.msg\n'}
+[47.310918] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/package_run_dependencies/smach_msgs\n'}
+[47.311006] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/parent_prefix_path/smach_msgs\n'}
+[47.311110] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/ament_prefix_path.sh\n'}
+[47.311158] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/ament_prefix_path.dsv\n'}
+[47.313229] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/path.sh\n'}
+[47.313281] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/path.dsv\n'}
+[47.316575] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.bash\n'}
+[47.316911] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.sh\n'}
+[47.316999] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.zsh\n'}
+[47.317062] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.dsv\n'}
+[47.318212] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/package.dsv\n'}
+[47.318295] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/packages/smach_msgs\n'}
+[47.318362] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_cExport.cmake\n'}
+[47.318558] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[47.318631] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[47.318728] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[47.318806] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_cppExport.cmake\n'}
+[47.318912] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[47.319013] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[47.319119] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[47.319196] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[47.319289] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cExport.cmake\n'}
+[47.319369] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[47.319454] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[47.319656] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[47.319722] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[47.319789] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[47.319869] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_pyExport.cmake\n'}
+[47.319969] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[47.320036] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[47.320108] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[47.320195] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[47.320259] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[47.320339] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[47.320445] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[47.320514] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[47.320600] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgsConfig.cmake\n'}
+[47.320685] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgsConfig-version.cmake\n'}
+[47.320772] (smach_msgs) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/package.xml\n'}
+[47.323578] (smach_msgs) CommandEnded: {'returncode': 0}
+[47.326731] (-) TimerEvent: {}
+[47.344273] (smach_msgs) JobEnded: {'identifier': 'smach_msgs', 'rc': 0}
+[47.346303] (smach_ros) JobStarted: {'identifier': 'smach_ros'}
+[47.426839] (-) TimerEvent: {}
+[47.527120] (-) TimerEvent: {}
+[47.627600] (-) TimerEvent: {}
+[47.728154] (-) TimerEvent: {}
+[47.830482] (-) TimerEvent: {}
+[47.930834] (-) TimerEvent: {}
+[48.031198] (-) TimerEvent: {}
+[48.041308] (panda_pick) StdoutLine: {'line': b'[100%] Built target pick_and_place_node\n'}
+[48.131277] (-) TimerEvent: {}
+[48.231617] (-) TimerEvent: {}
+[48.332002] (-) TimerEvent: {}
+[48.389987] (panda_pick) CommandEnded: {'returncode': 0}
+[48.396712] (panda_pick) JobProgress: {'identifier': 'panda_pick', 'progress': 'install'}
+[48.396754] (panda_pick) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aaa/robot/build/panda_pick'], 'cwd': '/home/aaa/robot/build/panda_pick', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/panda_pick'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[48.429374] (panda_pick) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[48.429867] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/lib/panda_pick/pick_and_place_node\n'}
+[48.431973] (panda_pick) StdoutLine: {'line': b'-- Set runtime path of "/home/aaa/robot/install/panda_pick/lib/panda_pick/pick_and_place_node" to ""\n'}
+[48.432010] (-) TimerEvent: {}
+[48.432493] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/ament_index/resource_index/package_run_dependencies/panda_pick\n'}
+[48.437985] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/ament_index/resource_index/parent_prefix_path/panda_pick\n'}
+[48.438632] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/environment/ament_prefix_path.sh\n'}
+[48.438855] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/environment/ament_prefix_path.dsv\n'}
+[48.439307] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/environment/path.sh\n'}
+[48.439522] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/environment/path.dsv\n'}
+[48.439780] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.bash\n'}
+[48.440113] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.sh\n'}
+[48.440464] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.zsh\n'}
+[48.440798] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.dsv\n'}
+[48.441133] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/package.dsv\n'}
+[48.441503] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/ament_index/resource_index/packages/panda_pick\n'}
+[48.441880] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/cmake/panda_pickConfig.cmake\n'}
+[48.442242] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/cmake/panda_pickConfig-version.cmake\n'}
+[48.442635] (panda_pick) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/panda_pick/share/panda_pick/package.xml\n'}
+[48.448032] (panda_pick) CommandEnded: {'returncode': 0}
+[48.449907] (panda_pick) JobEnded: {'identifier': 'panda_pick', 'rc': 0}
+[48.450203] (smach_demo) JobStarted: {'identifier': 'smach_demo'}
+[48.540734] (-) TimerEvent: {}
+[48.640994] (-) TimerEvent: {}
+[48.743820] (-) TimerEvent: {}
+[48.844246] (-) TimerEvent: {}
+[48.944718] (-) TimerEvent: {}
+[49.045037] (-) TimerEvent: {}
+[49.145348] (-) TimerEvent: {}
+[49.245616] (-) TimerEvent: {}
+[49.345914] (-) TimerEvent: {}
+[49.446510] (-) TimerEvent: {}
+[49.547784] (-) TimerEvent: {}
+[49.648275] (-) TimerEvent: {}
+[49.748622] (-) TimerEvent: {}
+[49.855757] (smach_ros) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/smach_ros', 'build', '--build-base', '/home/aaa/robot/build/smach_ros/build', 'install', '--record', '/home/aaa/robot/build/smach_ros/install.log', '--install-scripts', '$base/lib/smach_ros', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aaa/robot/ros2_ws/executive_smach/smach_ros', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'aaa', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/aaa/robot/install/smach_msgs/lib:/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/aaa', 'OLDPWD': '/home/aaa/robot/panda_demo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '80626', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'aaa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'aaa', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'MUJOCO_GL': 'osmesa', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VSGQG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/aaa/robot/build/smach_ros', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/aaa/robot/build/smach_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs'}, 'shell': False}
+[49.857739] (-) TimerEvent: {}
+[49.957978] (-) TimerEvent: {}
+[50.058369] (-) TimerEvent: {}
+[50.158720] (-) TimerEvent: {}
+[50.259004] (-) TimerEvent: {}
+[50.359372] (-) TimerEvent: {}
+[50.425292] (smach_demo) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../../build/smach_demo', 'build', '--build-base', '/home/aaa/robot/build/smach_demo/build', 'install', '--record', '/home/aaa/robot/build/smach_demo/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/aaa/robot/ros2_ws/src/smach_demo', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'aaa', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/aaa', 'OLDPWD': '/home/aaa/robot/panda_demo', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '80626', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'aaa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'aaa', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'MUJOCO_GL': 'osmesa', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.VSGQG3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.99', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/aaa/robot/build/smach_demo', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/aaa/robot/build/smach_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs'}, 'shell': False}
+[50.435647] (smach_ros) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[50.435866] (smach_ros) StderrLine: {'line': b'  warnings.warn(\n'}
+[50.457211] (smach_ros) StdoutLine: {'line': b'running egg_info\n'}
+[50.457726] (smach_ros) StdoutLine: {'line': b'creating ../../../build/smach_ros/smach_ros.egg-info\n'}
+[50.459394] (smach_ros) StdoutLine: {'line': b'writing ../../../build/smach_ros/smach_ros.egg-info/PKG-INFO\n'}
+[50.459494] (-) TimerEvent: {}
+[50.459903] (smach_ros) StderrLine: {'line': b'/usr/lib/python3/dist-packages/setuptools/dist.py:157: UserWarning: newlines not allowed and will break in the future\n'}
+[50.460062] (smach_ros) StderrLine: {'line': b'  warnings.warn("newlines not allowed and will break in the future")\n'}
+[50.460423] (smach_ros) StdoutLine: {'line': b'writing dependency_links to ../../../build/smach_ros/smach_ros.egg-info/dependency_links.txt\n'}
+[50.463027] (smach_ros) StdoutLine: {'line': b'writing requirements to ../../../build/smach_ros/smach_ros.egg-info/requires.txt\n'}
+[50.463270] (smach_ros) StdoutLine: {'line': b'writing top-level names to ../../../build/smach_ros/smach_ros.egg-info/top_level.txt\n'}
+[50.463568] (smach_ros) StdoutLine: {'line': b"writing manifest file '../../../build/smach_ros/smach_ros.egg-info/SOURCES.txt'\n"}
+[50.477148] (smach_ros) StdoutLine: {'line': b"reading manifest file '../../../build/smach_ros/smach_ros.egg-info/SOURCES.txt'\n"}
+[50.478772] (smach_ros) StdoutLine: {'line': b"writing manifest file '../../../build/smach_ros/smach_ros.egg-info/SOURCES.txt'\n"}
+[50.479158] (smach_ros) StdoutLine: {'line': b'running build\n'}
+[50.487613] (smach_ros) StdoutLine: {'line': b'running build_py\n'}
+[50.487668] (smach_ros) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach_ros/build\n'}
+[50.487691] (smach_ros) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach_ros/build/lib\n'}
+[50.487712] (smach_ros) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.487732] (smach_ros) StdoutLine: {'line': b'copying smach_ros/introspection.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.487753] (smach_ros) StdoutLine: {'line': b'copying smach_ros/monitor_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.487773] (smach_ros) StdoutLine: {'line': b'copying smach_ros/service_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.487793] (smach_ros) StdoutLine: {'line': b'copying smach_ros/simple_action_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.487814] (smach_ros) StdoutLine: {'line': b'copying smach_ros/__init__.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.487834] (smach_ros) StdoutLine: {'line': b'copying smach_ros/action_server_wrapper.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.487854] (smach_ros) StdoutLine: {'line': b'copying smach_ros/ros_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.495687] (smach_ros) StdoutLine: {'line': b'copying smach_ros/condition_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.496087] (smach_ros) StdoutLine: {'line': b'copying smach_ros/node.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.496414] (smach_ros) StdoutLine: {'line': b'copying smach_ros/util.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros\n'}
+[50.496818] (smach_ros) StdoutLine: {'line': b'running install\n'}
+[50.497278] (smach_ros) StdoutLine: {'line': b'running install_lib\n'}
+[50.501122] (smach_ros) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.501408] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/introspection.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.501765] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/monitor_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.502094] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/service_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.502480] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/simple_action_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.502824] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/__init__.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.503137] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/action_server_wrapper.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.503474] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/ros_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.503807] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/condition_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.504083] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/node.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.504397] (smach_ros) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/util.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros\n'}
+[50.504979] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/introspection.py to introspection.cpython-310.pyc\n'}
+[50.511474] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/monitor_state.py to monitor_state.cpython-310.pyc\n'}
+[50.517395] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/service_state.py to service_state.cpython-310.pyc\n'}
+[50.518329] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/simple_action_state.py to simple_action_state.cpython-310.pyc\n'}
+[50.524078] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/__init__.py to __init__.cpython-310.pyc\n'}
+[50.527117] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/action_server_wrapper.py to action_server_wrapper.cpython-310.pyc\n'}
+[50.528104] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/ros_state.py to ros_state.cpython-310.pyc\n'}
+[50.528570] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/condition_state.py to condition_state.cpython-310.pyc\n'}
+[50.529177] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/node.py to node.cpython-310.pyc\n'}
+[50.529636] (smach_ros) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/util.py to util.cpython-310.pyc\n'}
+[50.530064] (smach_ros) StdoutLine: {'line': b'running install_data\n'}
+[50.530265] (smach_ros) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_ros/share/ament_index\n'}
+[50.530491] (smach_ros) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_ros/share/ament_index/resource_index\n'}
+[50.530729] (smach_ros) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_ros/share/ament_index/resource_index/packages\n'}
+[50.530893] (smach_ros) StdoutLine: {'line': b'copying resource/smach_ros -> /home/aaa/robot/install/smach_ros/share/ament_index/resource_index/packages\n'}
+[50.534538] (smach_ros) StdoutLine: {'line': b'copying package.xml -> /home/aaa/robot/install/smach_ros/share/smach_ros\n'}
+[50.535736] (smach_ros) StdoutLine: {'line': b'running install_egg_info\n'}
+[50.536849] (smach_ros) StdoutLine: {'line': b'Copying ../../../build/smach_ros/smach_ros.egg-info to /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros-3.0.3-py3.10.egg-info\n'}
+[50.538719] (smach_ros) StdoutLine: {'line': b'running install_scripts\n'}
+[50.559578] (-) TimerEvent: {}
+[50.597872] (smach_ros) StdoutLine: {'line': b"writing list of installed files to '/home/aaa/robot/build/smach_ros/install.log'\n"}
+[50.657111] (smach_ros) CommandEnded: {'returncode': 0}
+[50.657282] (smach_ros) JobEnded: {'identifier': 'smach_ros', 'rc': 0}
+[50.659246] (executive_smach) JobStarted: {'identifier': 'executive_smach'}
+[50.659678] (-) TimerEvent: {}
+[50.669262] (executive_smach) JobProgress: {'identifier': 'executive_smach', 'progress': 'cmake'}
+[50.669643] (executive_smach) Command: {'cmd': ['/usr/bin/cmake', '/home/aaa/robot/ros2_ws/executive_smach/executive_smach', '-DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/executive_smach'], 'cwd': '/home/aaa/robot/build/executive_smach', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/install/smach_msgs/lib:/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/executive_smach'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[50.759795] (-) TimerEvent: {}
+[50.860121] (-) TimerEvent: {}
+[50.903838] (executive_smach) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[50.960243] (-) TimerEvent: {}
+[51.039061] (smach_demo) StdoutLine: {'line': b'running egg_info\n'}
+[51.039728] (smach_demo) StdoutLine: {'line': b'creating ../../../build/smach_demo/smach_demo.egg-info\n'}
+[51.040100] (smach_demo) StdoutLine: {'line': b'writing ../../../build/smach_demo/smach_demo.egg-info/PKG-INFO\n'}
+[51.040481] (smach_demo) StdoutLine: {'line': b'writing dependency_links to ../../../build/smach_demo/smach_demo.egg-info/dependency_links.txt\n'}
+[51.040750] (smach_demo) StdoutLine: {'line': b'writing entry points to ../../../build/smach_demo/smach_demo.egg-info/entry_points.txt\n'}
+[51.048854] (smach_demo) StdoutLine: {'line': b'writing requirements to ../../../build/smach_demo/smach_demo.egg-info/requires.txt\n'}
+[51.049278] (smach_demo) StdoutLine: {'line': b'writing top-level names to ../../../build/smach_demo/smach_demo.egg-info/top_level.txt\n'}
+[51.049810] (smach_demo) StdoutLine: {'line': b"writing manifest file '../../../build/smach_demo/smach_demo.egg-info/SOURCES.txt'\n"}
+[51.058742] (smach_demo) StdoutLine: {'line': b"reading manifest file '../../../build/smach_demo/smach_demo.egg-info/SOURCES.txt'\n"}
+[51.059403] (smach_demo) StdoutLine: {'line': b"writing manifest file '../../../build/smach_demo/smach_demo.egg-info/SOURCES.txt'\n"}
+[51.059697] (smach_demo) StdoutLine: {'line': b'running build\n'}
+[51.059876] (smach_demo) StdoutLine: {'line': b'running build_py\n'}
+[51.060122] (smach_demo) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach_demo/build\n'}
+[51.060291] (-) TimerEvent: {}
+[51.060457] (smach_demo) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach_demo/build/lib\n'}
+[51.060637] (smach_demo) StdoutLine: {'line': b'creating /home/aaa/robot/build/smach_demo/build/lib/smach_demo\n'}
+[51.061011] (smach_demo) StdoutLine: {'line': b'copying smach_demo/__init__.py -> /home/aaa/robot/build/smach_demo/build/lib/smach_demo\n'}
+[51.061398] (smach_demo) StdoutLine: {'line': b'copying smach_demo/demo.py -> /home/aaa/robot/build/smach_demo/build/lib/smach_demo\n'}
+[51.062570] (smach_demo) StdoutLine: {'line': b'running install\n'}
+[51.062916] (smach_demo) StdoutLine: {'line': b'running install_lib\n'}
+[51.063446] (smach_demo) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo\n'}
+[51.063621] (smach_demo) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_demo/build/lib/smach_demo/__init__.py -> /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo\n'}
+[51.063860] (smach_demo) StdoutLine: {'line': b'copying /home/aaa/robot/build/smach_demo/build/lib/smach_demo/demo.py -> /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo\n'}
+[51.065151] (smach_demo) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo/__init__.py to __init__.cpython-310.pyc\n'}
+[51.065454] (smach_demo) StdoutLine: {'line': b'byte-compiling /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo/demo.py to demo.cpython-310.pyc\n'}
+[51.065680] (smach_demo) StderrLine: {'line': b'Sorry: IndentationError: expected an indented block after function definition on line 6 (demo.py, line 8)\n'}
+[51.065828] (smach_demo) StdoutLine: {'line': b'running install_data\n'}
+[51.066014] (smach_demo) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_demo/share/ament_index\n'}
+[51.066177] (smach_demo) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_demo/share/ament_index/resource_index\n'}
+[51.066323] (smach_demo) StdoutLine: {'line': b'creating /home/aaa/robot/install/smach_demo/share/ament_index/resource_index/packages\n'}
+[51.066479] (smach_demo) StdoutLine: {'line': b'copying resource/smach_demo -> /home/aaa/robot/install/smach_demo/share/ament_index/resource_index/packages\n'}
+[51.066655] (smach_demo) StdoutLine: {'line': b'copying package.xml -> /home/aaa/robot/install/smach_demo/share/smach_demo\n'}
+[51.069146] (smach_demo) StdoutLine: {'line': b'running install_egg_info\n'}
+[51.070327] (smach_demo) StdoutLine: {'line': b'Copying ../../../build/smach_demo/smach_demo.egg-info to /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo-0.0.0-py3.10.egg-info\n'}
+[51.070841] (smach_demo) StdoutLine: {'line': b'running install_scripts\n'}
+[51.160411] (-) TimerEvent: {}
+[51.193170] (executive_smach) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[51.204794] (executive_smach) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[51.212672] (smach_demo) StdoutLine: {'line': b'Installing demo script to /home/aaa/robot/install/smach_demo/lib/smach_demo\n'}
+[51.220783] (smach_demo) StdoutLine: {'line': b"writing list of installed files to '/home/aaa/robot/build/smach_demo/install.log'\n"}
+[51.261339] (-) TimerEvent: {}
+[51.311947] (smach_demo) CommandEnded: {'returncode': 0}
+[51.313429] (smach_demo) JobEnded: {'identifier': 'smach_demo', 'rc': 0}
+[51.361905] (-) TimerEvent: {}
+[51.462188] (-) TimerEvent: {}
+[51.565148] (-) TimerEvent: {}
+[51.596386] (executive_smach) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[51.604894] (executive_smach) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[51.606292] (executive_smach) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[51.615863] (executive_smach) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[51.620483] (executive_smach) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[51.665247] (-) TimerEvent: {}
+[51.769418] (-) TimerEvent: {}
+[51.869790] (-) TimerEvent: {}
+[51.970092] (-) TimerEvent: {}
+[52.070412] (-) TimerEvent: {}
+[52.170716] (-) TimerEvent: {}
+[52.189682] (executive_smach) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[52.189820] (executive_smach) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[52.190304] (executive_smach) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[52.190584] (executive_smach) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[52.231039] (executive_smach) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[52.270811] (-) TimerEvent: {}
+[52.371069] (-) TimerEvent: {}
+[52.471313] (-) TimerEvent: {}
+[52.571531] (-) TimerEvent: {}
+[52.671784] (-) TimerEvent: {}
+[52.772067] (-) TimerEvent: {}
+[52.872357] (-) TimerEvent: {}
+[52.972611] (-) TimerEvent: {}
+[53.015812] (executive_smach) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[53.072703] (-) TimerEvent: {}
+[53.172946] (-) TimerEvent: {}
+[53.273210] (-) TimerEvent: {}
+[53.373481] (-) TimerEvent: {}
+[53.473832] (-) TimerEvent: {}
+[53.574202] (-) TimerEvent: {}
+[53.655511] (executive_smach) StdoutLine: {'line': b'-- Configuring done\n'}
+[53.656972] (executive_smach) StdoutLine: {'line': b'-- Generating done\n'}
+[53.661184] (executive_smach) StdoutLine: {'line': b'-- Build files have been written to: /home/aaa/robot/build/executive_smach\n'}
+[53.674868] (-) TimerEvent: {}
+[53.675183] (executive_smach) CommandEnded: {'returncode': 0}
+[53.685601] (executive_smach) JobProgress: {'identifier': 'executive_smach', 'progress': 'build'}
+[53.685618] (executive_smach) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/aaa/robot/build/executive_smach', '--', '-j2', '-l2'], 'cwd': '/home/aaa/robot/build/executive_smach', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/install/smach_msgs/lib:/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/executive_smach'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[53.774967] (-) TimerEvent: {}
+[53.866690] (executive_smach) CommandEnded: {'returncode': 0}
+[53.873741] (executive_smach) JobProgress: {'identifier': 'executive_smach', 'progress': 'install'}
+[53.873769] (executive_smach) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/aaa/robot/build/executive_smach'], 'cwd': '/home/aaa/robot/build/executive_smach', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'aaa'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/aaa/robot/install/smach_msgs/lib:/home/aaa/robot/ros2_ws/install/smach_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/aaa'), ('OLDPWD', '/home/aaa/robot/panda_demo'), ('DESKTOP_SESSION', 'ubuntu'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('SYSTEMD_EXEC_PID', '80626'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/aaa/robot/ros2_ws/install:/home/aaa/robot/ros2_ws/src/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'aaa'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'aaa'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/aaa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/aaa:@/tmp/.ICE-unix/80127,unix/aaa:/tmp/.ICE-unix/80127'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/491bc211_6255_4f08_a605_5155a269d5ab'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('MUJOCO_GL', 'osmesa'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.VSGQG3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.99'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/aaa/robot/build/executive_smach'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach_ros:/home/aaa/robot/ros2_ws/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/ros2_ws/build/smach_demo:/home/aaa/robot/ros2_ws/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/build/smach:/home/aaa/robot/ros2_ws/install/smach/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/install/mj_bridge/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/smach_demo/lib/python3.10/site-packages:/home/aaa/robot/ros2_ws/src/install/mj_bridge/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble')]), 'shell': False}
+[53.875033] (-) TimerEvent: {}
+[53.908126] (executive_smach) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[53.921234] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/ament_index/resource_index/package_run_dependencies/executive_smach\n'}
+[53.921563] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/ament_index/resource_index/parent_prefix_path/executive_smach\n'}
+[53.921610] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/environment/ament_prefix_path.sh\n'}
+[53.921864] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/environment/ament_prefix_path.dsv\n'}
+[53.921891] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/environment/path.sh\n'}
+[53.921915] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/environment/path.dsv\n'}
+[53.921937] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/local_setup.bash\n'}
+[53.925175] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/local_setup.sh\n'}
+[53.925392] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/local_setup.zsh\n'}
+[53.925437] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/local_setup.dsv\n'}
+[53.925705] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/package.dsv\n'}
+[53.925737] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/ament_index/resource_index/packages/executive_smach\n'}
+[53.925759] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/cmake/executive_smachConfig.cmake\n'}
+[53.925781] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/cmake/executive_smachConfig-version.cmake\n'}
+[53.925803] (executive_smach) StdoutLine: {'line': b'-- Installing: /home/aaa/robot/install/executive_smach/share/executive_smach/package.xml\n'}
+[53.926761] (executive_smach) CommandEnded: {'returncode': 0}
+[53.933200] (executive_smach) JobEnded: {'identifier': 'executive_smach', 'rc': 0}
+[53.933412] (-) EventReactorShutdown: {}

@@ -1,0 +1,63 @@
+[2.511s] Invoking command in '/home/aaa/robot/ros2_ws/executive_smach/smach_ros': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/build/smach_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_ros build --build-base /home/aaa/robot/build/smach_ros/build install --record /home/aaa/robot/build/smach_ros/install.log --install-scripts $base/lib/smach_ros --single-version-externally-managed install_data
+[3.089s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[3.090s]   warnings.warn(
+[3.111s] running egg_info
+[3.111s] creating ../../../build/smach_ros/smach_ros.egg-info
+[3.113s] writing ../../../build/smach_ros/smach_ros.egg-info/PKG-INFO
+[3.114s] /usr/lib/python3/dist-packages/setuptools/dist.py:157: UserWarning: newlines not allowed and will break in the future
+[3.114s]   warnings.warn("newlines not allowed and will break in the future")
+[3.114s] writing dependency_links to ../../../build/smach_ros/smach_ros.egg-info/dependency_links.txt
+[3.117s] writing requirements to ../../../build/smach_ros/smach_ros.egg-info/requires.txt
+[3.117s] writing top-level names to ../../../build/smach_ros/smach_ros.egg-info/top_level.txt
+[3.117s] writing manifest file '../../../build/smach_ros/smach_ros.egg-info/SOURCES.txt'
+[3.131s] reading manifest file '../../../build/smach_ros/smach_ros.egg-info/SOURCES.txt'
+[3.133s] writing manifest file '../../../build/smach_ros/smach_ros.egg-info/SOURCES.txt'
+[3.133s] running build
+[3.141s] running build_py
+[3.141s] creating /home/aaa/robot/build/smach_ros/build
+[3.141s] creating /home/aaa/robot/build/smach_ros/build/lib
+[3.141s] creating /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.141s] copying smach_ros/introspection.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.141s] copying smach_ros/monitor_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.141s] copying smach_ros/service_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.141s] copying smach_ros/simple_action_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.142s] copying smach_ros/__init__.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.142s] copying smach_ros/action_server_wrapper.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.142s] copying smach_ros/ros_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.149s] copying smach_ros/condition_state.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.150s] copying smach_ros/node.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.150s] copying smach_ros/util.py -> /home/aaa/robot/build/smach_ros/build/lib/smach_ros
+[3.151s] running install
+[3.151s] running install_lib
+[3.155s] creating /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.155s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/introspection.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.155s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/monitor_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.156s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/service_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.156s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/simple_action_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.157s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/__init__.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.157s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/action_server_wrapper.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.157s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/ros_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.158s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/condition_state.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.158s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/node.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.158s] copying /home/aaa/robot/build/smach_ros/build/lib/smach_ros/util.py -> /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros
+[3.159s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/introspection.py to introspection.cpython-310.pyc
+[3.165s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/monitor_state.py to monitor_state.cpython-310.pyc
+[3.171s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/service_state.py to service_state.cpython-310.pyc
+[3.172s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/simple_action_state.py to simple_action_state.cpython-310.pyc
+[3.178s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/__init__.py to __init__.cpython-310.pyc
+[3.181s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/action_server_wrapper.py to action_server_wrapper.cpython-310.pyc
+[3.182s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/ros_state.py to ros_state.cpython-310.pyc
+[3.182s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/condition_state.py to condition_state.cpython-310.pyc
+[3.183s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/node.py to node.cpython-310.pyc
+[3.183s] byte-compiling /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros/util.py to util.cpython-310.pyc
+[3.184s] running install_data
+[3.184s] creating /home/aaa/robot/install/smach_ros/share/ament_index
+[3.184s] creating /home/aaa/robot/install/smach_ros/share/ament_index/resource_index
+[3.184s] creating /home/aaa/robot/install/smach_ros/share/ament_index/resource_index/packages
+[3.185s] copying resource/smach_ros -> /home/aaa/robot/install/smach_ros/share/ament_index/resource_index/packages
+[3.188s] copying package.xml -> /home/aaa/robot/install/smach_ros/share/smach_ros
+[3.189s] running install_egg_info
+[3.191s] Copying ../../../build/smach_ros/smach_ros.egg-info to /home/aaa/robot/install/smach_ros/lib/python3.10/site-packages/smach_ros-3.0.3-py3.10.egg-info
+[3.192s] running install_scripts
+[3.252s] writing list of installed files to '/home/aaa/robot/build/smach_ros/install.log'
+[3.311s] Invoked command in '/home/aaa/robot/ros2_ws/executive_smach/smach_ros' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/build/smach_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_ros build --build-base /home/aaa/robot/build/smach_ros/build install --record /home/aaa/robot/build/smach_ros/install.log --install-scripts $base/lib/smach_ros --single-version-externally-managed install_data

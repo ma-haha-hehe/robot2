@@ -1,0 +1,10 @@
+/home/aaa/robot/build/panda_pick/CMakeFiles/uninstall.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/panda_pick_uninstall.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/pick_and_place_node.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/test.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/edit_cache.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/rebuild_cache.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/list_install_components.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/install.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/install/local.dir
+/home/aaa/robot/build/panda_pick/CMakeFiles/install/strip.dir

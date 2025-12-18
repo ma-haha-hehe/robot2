@@ -1,0 +1,291 @@
+[0.740s] Invoking command in '/home/aaa/robot/build/smach_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ros2_ws/executive_smach/smach_msgs -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/smach_msgs
+[1.357s] -- The C compiler identification is GNU 11.4.0
+[1.667s] -- The CXX compiler identification is GNU 11.4.0
+[1.704s] -- Detecting C compiler ABI info
+[1.976s] -- Detecting C compiler ABI info - done
+[1.980s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.980s] -- Detecting C compile features
+[1.981s] -- Detecting C compile features - done
+[1.986s] -- Detecting CXX compiler ABI info
+[2.282s] -- Detecting CXX compiler ABI info - done
+[2.285s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.286s] -- Detecting CXX compile features
+[2.291s] -- Detecting CXX compile features - done
+[2.318s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.799s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.176s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[3.327s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.340s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.354s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.372s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.428s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.508s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[3.550s] -- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)
+[4.429s] -- Found ament_cmake_cppcheck: 0.12.14 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[4.436s] -- Found ament_cmake_cpplint: 0.12.14 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[4.452s] -- Found ament_cmake_uncrustify: 0.12.14 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[4.471s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[5.858s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.355s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.479s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[6.482s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[6.625s] -- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[6.626s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.626s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[6.626s] -- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so
+[6.704s] -- Found PythonExtra: .so  
+[6.920s] -- Found ament_cmake_flake8: 0.12.14 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[6.938s] -- Found ament_cmake_pep257: 0.12.14 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[6.963s] -- Configuring done
+[6.987s] -- Generating done
+[7.000s] -- Build files have been written to: /home/aaa/robot/build/smach_msgs
+[7.008s] Invoked command in '/home/aaa/robot/build/smach_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ros2_ws/executive_smach/smach_msgs -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/smach_msgs
+[7.008s] Invoking command in '/home/aaa/robot/build/smach_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/build/smach_msgs -- -j2 -l2
+[7.242s] [  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[9.880s] [  2%] Built target smach_msgs__cpp
+[9.968s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[12.104s] [  6%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_c.dir/rosidl_generator_c/smach_msgs/msg/detail/smach_container_initial_status_cmd__functions.c.o[0m
+[12.311s] [  8%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_c.dir/rosidl_generator_c/smach_msgs/msg/detail/smach_container_structure__functions.c.o[0m
+[12.510s] [ 10%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_c.dir/rosidl_generator_c/smach_msgs/msg/detail/smach_container_status__functions.c.o[0m
+[12.734s] [ 12%] [32m[1mLinking C shared library libsmach_msgs__rosidl_generator_c.so[0m
+[12.871s] [ 12%] Built target smach_msgs__rosidl_generator_c
+[13.016s] [ 12%] Built target ament_cmake_python_copy_smach_msgs
+[13.088s] [ 14%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[14.196s] [ 17%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/smach_msgs/msg/smach_container_initial_status_cmd__type_support.cpp.o[0m
+[15.010s] [ 19%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/smach_msgs/msg/smach_container_structure__type_support.cpp.o[0m
+[15.870s] [ 21%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/smach_msgs/msg/smach_container_status__type_support.cpp.o[0m
+[16.930s] [ 23%] [32m[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_cpp.so[0m
+[17.021s] [ 23%] Built target smach_msgs__rosidl_typesupport_cpp
+[17.026s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[18.312s] [ 27%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support_c.cpp.o[0m
+[19.314s] [ 29%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/smach_msgs/msg/detail/smach_container_structure__type_support_c.cpp.o[0m
+[20.460s] [ 31%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/smach_msgs/msg/detail/smach_container_status__type_support_c.cpp.o[0m
+[21.607s] [ 34%] [32m[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[21.784s] [ 34%] Built target smach_msgs__rosidl_typesupport_fastrtps_c
+[21.871s] [ 36%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[23.252s] [ 38%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/smach_msgs/msg/detail/dds_fastrtps/smach_container_initial_status_cmd__type_support.cpp.o[0m
+[25.107s] [ 40%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/smach_msgs/msg/detail/dds_fastrtps/smach_container_structure__type_support.cpp.o[0m
+[26.618s] [ 42%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/smach_msgs/msg/detail/dds_fastrtps/smach_container_status__type_support.cpp.o[0m
+[27.943s] [ 44%] [32m[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[28.242s] [ 44%] Built target smach_msgs__rosidl_typesupport_fastrtps_cpp
+[28.312s] [ 46%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[29.616s] [ 48%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.c.o[0m
+[29.806s] [ 51%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/smach_msgs/msg/detail/smach_container_structure__type_support.c.o[0m
+[29.992s] [ 53%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/smach_msgs/msg/detail/smach_container_status__type_support.c.o[0m
+[30.212s] [ 55%] [32m[1mLinking C shared library libsmach_msgs__rosidl_typesupport_introspection_c.so[0m
+[30.361s] [ 55%] Built target smach_msgs__rosidl_typesupport_introspection_c
+[30.414s] [ 57%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[32.327s] [ 59%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/smach_msgs/msg/smach_container_initial_status_cmd__type_support.cpp.o[0m
+[32.644s] [ 61%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/smach_msgs/msg/smach_container_structure__type_support.cpp.o[0m
+[32.850s] [ 63%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/smach_msgs/msg/smach_container_status__type_support.cpp.o[0m
+[33.055s] [ 65%] [32m[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_c.so[0m
+[33.371s] [ 65%] Built target smach_msgs__rosidl_typesupport_c
+[33.423s] [ 68%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[35.235s] [ 70%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.cpp.o[0m
+[37.543s] [ 72%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/smach_msgs/msg/detail/smach_container_structure__type_support.cpp.o[0m
+[39.098s] [ 74%] [32mBuilding CXX object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/smach_msgs/msg/detail/smach_container_status__type_support.cpp.o[0m
+[40.392s] [ 76%] [32m[1mLinking CXX shared library libsmach_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[40.778s] [ 76%] Built target smach_msgs__rosidl_typesupport_introspection_cpp
+[41.514s] running egg_info
+[41.514s] creating smach_msgs.egg-info
+[41.514s] writing smach_msgs.egg-info/PKG-INFO
+[41.515s] writing dependency_links to smach_msgs.egg-info/dependency_links.txt
+[41.515s] writing top-level names to smach_msgs.egg-info/top_level.txt
+[41.515s] writing manifest file 'smach_msgs.egg-info/SOURCES.txt'
+[41.519s] reading manifest file 'smach_msgs.egg-info/SOURCES.txt'
+[41.519s] writing manifest file 'smach_msgs.egg-info/SOURCES.txt'
+[41.612s] [ 76%] Built target ament_cmake_python_build_smach_msgs_egg
+[41.622s] [ 76%] Built target smach_msgs
+[41.741s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[43.531s] [ 78%] Built target smach_msgs__py
+[43.736s] [ 80%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_py.dir/rosidl_generator_py/smach_msgs/msg/_smach_container_initial_status_cmd_s.c.o[0m
+[44.120s] [ 82%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_py.dir/rosidl_generator_py/smach_msgs/msg/_smach_container_structure_s.c.o[0m
+[44.428s] [ 85%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_generator_py.dir/rosidl_generator_py/smach_msgs/msg/_smach_container_status_s.c.o[0m
+[44.813s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/smach_msgs/libsmach_msgs__rosidl_generator_py.so[0m
+[45.036s] [ 87%] Built target smach_msgs__rosidl_generator_py
+[45.139s] [ 89%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[45.484s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so[0m
+[45.684s] [ 91%] Built target smach_msgs__rosidl_typesupport_fastrtps_c__pyext
+[45.835s] [ 93%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[46.143s] [ 95%] [32m[1mLinking C shared library rosidl_generator_py/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so[0m
+[46.271s] [ 95%] Built target smach_msgs__rosidl_typesupport_introspection_c__pyext
+[46.399s] [ 97%] [32mBuilding C object CMakeFiles/smach_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[46.725s] [100%] [32m[1mLinking C shared library rosidl_generator_py/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so[0m
+[46.897s] [100%] Built target smach_msgs__rosidl_typesupport_c__pyext
+[46.953s] Invoked command in '/home/aaa/robot/build/smach_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/build/smach_msgs -- -j2 -l2
+[47.016s] Invoking command in '/home/aaa/robot/build/smach_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/build/smach_msgs
+[47.050s] -- Install configuration: ""
+[47.050s] -- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/rosidl_interfaces/smach_msgs
+[47.051s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs
+[47.051s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg
+[47.051s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_initial_status_cmd.h
+[47.051s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_status.h
+[47.051s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_structure.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__functions.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__functions.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__functions.c
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__struct.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__struct.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__functions.c
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__struct.h
+[47.052s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__functions.h
+[47.053s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__functions.c
+[47.053s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_generator_c__visibility_control.h
+[47.053s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/library_path.sh
+[47.053s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/library_path.dsv
+[47.054s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_c.so
+[47.056s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_c.so" to ""
+[47.056s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs
+[47.056s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg
+[47.056s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[47.056s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail
+[47.056s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_fastrtps_c.h
+[47.056s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_fastrtps_c.h
+[47.057s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_fastrtps_c.h
+[47.057s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_c.so
+[47.057s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[47.057s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs
+[47.057s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg
+[47.057s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_structure.hpp
+[47.058s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[47.058s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_initial_status_cmd.hpp
+[47.059s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail
+[47.059s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__traits.hpp
+[47.059s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.hpp
+[47.059s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__traits.hpp
+[47.059s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.hpp
+[47.061s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__struct.hpp
+[47.061s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__builder.hpp
+[47.064s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__builder.hpp
+[47.064s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__struct.hpp
+[47.064s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__traits.hpp
+[47.064s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__builder.hpp
+[47.064s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__struct.hpp
+[47.064s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.hpp
+[47.068s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/smach_container_status.hpp
+[47.068s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs
+[47.068s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg
+[47.068s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[47.068s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail
+[47.068s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/dds_fastrtps
+[47.068s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[47.068s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_fastrtps_cpp.hpp
+[47.068s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_fastrtps_cpp.hpp
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_cpp.so
+[47.069s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[47.069s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs
+[47.069s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[47.069s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_introspection_c.h
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.c
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.c
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_introspection_c.h
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.c
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_introspection_c.h
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_c.so
+[47.069s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_c.so" to ""
+[47.069s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_c.so
+[47.070s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_c.so" to ""
+[47.070s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs
+[47.070s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg
+[47.070s] -- Up-to-date: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__rosidl_typesupport_introspection_cpp.hpp
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__type_support.cpp
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__type_support.cpp
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_initial_status_cmd__rosidl_typesupport_introspection_cpp.hpp
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_status__type_support.cpp
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/include/smach_msgs/smach_msgs/msg/detail/smach_container_structure__rosidl_typesupport_introspection_cpp.hpp
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_cpp.so
+[47.070s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[47.070s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_cpp.so
+[47.071s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_typesupport_cpp.so" to ""
+[47.071s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/pythonpath.sh
+[47.071s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/pythonpath.dsv
+[47.071s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info
+[47.071s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/top_level.txt
+[47.072s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/PKG-INFO
+[47.072s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/dependency_links.txt
+[47.072s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs-3.0.3-py3.10.egg-info/SOURCES.txt
+[47.072s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs
+[47.072s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[47.072s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_c.c
+[47.072s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/__init__.py
+[47.073s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[47.073s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/_smach_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[47.073s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[47.073s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg
+[47.074s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_initial_status_cmd_s.c
+[47.074s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_status.py
+[47.074s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_status_s.c
+[47.075s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_structure_s.c
+[47.075s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_structure.py
+[47.075s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_initial_status_cmd.py
+[47.078s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/__init__.py
+[47.078s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/libsmach_msgs__rosidl_generator_py.so
+[47.078s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[47.225s] Listing '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs'...
+[47.225s] Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/__init__.py'...
+[47.225s] Listing '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg'...
+[47.225s] Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/__init__.py'...
+[47.225s] Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_initial_status_cmd.py'...
+[47.225s] Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_status.py'...
+[47.225s] Compiling '/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/msg/_smach_container_structure.py'...
+[47.251s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[47.251s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""
+[47.251s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[47.252s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""
+[47.252s] -- Installing: /home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[47.252s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages/smach_msgs/smach_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""
+[47.252s] -- Installing: /home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_py.so
+[47.252s] -- Set runtime path of "/home/aaa/robot/install/smach_msgs/lib/libsmach_msgs__rosidl_generator_py.so" to ""
+[47.252s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerInitialStatusCmd.idl
+[47.252s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStructure.idl
+[47.252s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStatus.idl
+[47.253s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerInitialStatusCmd.msg
+[47.253s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStructure.msg
+[47.253s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/msg/SmachContainerStatus.msg
+[47.253s] -- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/package_run_dependencies/smach_msgs
+[47.253s] -- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/parent_prefix_path/smach_msgs
+[47.253s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/ament_prefix_path.sh
+[47.253s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/ament_prefix_path.dsv
+[47.256s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/path.sh
+[47.256s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/environment/path.dsv
+[47.259s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.bash
+[47.259s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.sh
+[47.259s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.zsh
+[47.259s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/local_setup.dsv
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/package.dsv
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/ament_index/resource_index/packages/smach_msgs
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_cExport.cmake
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_cExport-noconfig.cmake
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_cppExport.cmake
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[47.261s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cExport.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cExport.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cppExport.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_pyExport.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/export_smach_msgs__rosidl_generator_pyExport-noconfig.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/rosidl_cmake-extras.cmake
+[47.262s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgsConfig.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/cmake/smach_msgsConfig-version.cmake
+[47.263s] -- Installing: /home/aaa/robot/install/smach_msgs/share/smach_msgs/package.xml
+[47.266s] Invoked command in '/home/aaa/robot/build/smach_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/build/smach_msgs

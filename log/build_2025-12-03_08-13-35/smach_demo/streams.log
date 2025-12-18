@@ -1,0 +1,38 @@
+[1.975s] Invoking command in '/home/aaa/robot/ros2_ws/src/smach_demo': PYTHONPATH=/home/aaa/robot/build/smach_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_demo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_demo build --build-base /home/aaa/robot/build/smach_demo/build install --record /home/aaa/robot/build/smach_demo/install.log --single-version-externally-managed install_data
+[2.589s] running egg_info
+[2.590s] creating ../../../build/smach_demo/smach_demo.egg-info
+[2.590s] writing ../../../build/smach_demo/smach_demo.egg-info/PKG-INFO
+[2.590s] writing dependency_links to ../../../build/smach_demo/smach_demo.egg-info/dependency_links.txt
+[2.591s] writing entry points to ../../../build/smach_demo/smach_demo.egg-info/entry_points.txt
+[2.599s] writing requirements to ../../../build/smach_demo/smach_demo.egg-info/requires.txt
+[2.599s] writing top-level names to ../../../build/smach_demo/smach_demo.egg-info/top_level.txt
+[2.600s] writing manifest file '../../../build/smach_demo/smach_demo.egg-info/SOURCES.txt'
+[2.609s] reading manifest file '../../../build/smach_demo/smach_demo.egg-info/SOURCES.txt'
+[2.609s] writing manifest file '../../../build/smach_demo/smach_demo.egg-info/SOURCES.txt'
+[2.610s] running build
+[2.610s] running build_py
+[2.610s] creating /home/aaa/robot/build/smach_demo/build
+[2.610s] creating /home/aaa/robot/build/smach_demo/build/lib
+[2.610s] creating /home/aaa/robot/build/smach_demo/build/lib/smach_demo
+[2.611s] copying smach_demo/__init__.py -> /home/aaa/robot/build/smach_demo/build/lib/smach_demo
+[2.611s] copying smach_demo/demo.py -> /home/aaa/robot/build/smach_demo/build/lib/smach_demo
+[2.612s] running install
+[2.613s] running install_lib
+[2.613s] creating /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo
+[2.613s] copying /home/aaa/robot/build/smach_demo/build/lib/smach_demo/__init__.py -> /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo
+[2.614s] copying /home/aaa/robot/build/smach_demo/build/lib/smach_demo/demo.py -> /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo
+[2.615s] byte-compiling /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo/__init__.py to __init__.cpython-310.pyc
+[2.615s] byte-compiling /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo/demo.py to demo.cpython-310.pyc
+[2.615s] Sorry: IndentationError: expected an indented block after function definition on line 6 (demo.py, line 8)
+[2.616s] running install_data
+[2.616s] creating /home/aaa/robot/install/smach_demo/share/ament_index
+[2.616s] creating /home/aaa/robot/install/smach_demo/share/ament_index/resource_index
+[2.616s] creating /home/aaa/robot/install/smach_demo/share/ament_index/resource_index/packages
+[2.616s] copying resource/smach_demo -> /home/aaa/robot/install/smach_demo/share/ament_index/resource_index/packages
+[2.616s] copying package.xml -> /home/aaa/robot/install/smach_demo/share/smach_demo
+[2.619s] running install_egg_info
+[2.620s] Copying ../../../build/smach_demo/smach_demo.egg-info to /home/aaa/robot/install/smach_demo/lib/python3.10/site-packages/smach_demo-0.0.0-py3.10.egg-info
+[2.621s] running install_scripts
+[2.763s] Installing demo script to /home/aaa/robot/install/smach_demo/lib/smach_demo
+[2.771s] writing list of installed files to '/home/aaa/robot/build/smach_demo/install.log'
+[2.862s] Invoked command in '/home/aaa/robot/ros2_ws/src/smach_demo' returned '0': PYTHONPATH=/home/aaa/robot/build/smach_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_demo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_demo build --build-base /home/aaa/robot/build/smach_demo/build install --record /home/aaa/robot/build/smach_demo/install.log --single-version-externally-managed install_data

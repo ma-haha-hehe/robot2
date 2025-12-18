@@ -1,0 +1,62 @@
+[2.000s] Invoking command in '/home/aaa/robot/ros2_ws/src/mj_bridge': PYTHONPATH=/home/aaa/robot/build/mj_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/mj_bridge build --build-base /home/aaa/robot/build/mj_bridge/build install --record /home/aaa/robot/build/mj_bridge/install.log --single-version-externally-managed install_data
+[2.702s] running egg_info
+[2.702s] creating ../../../build/mj_bridge/mj_bridge.egg-info
+[2.703s] writing ../../../build/mj_bridge/mj_bridge.egg-info/PKG-INFO
+[2.704s] writing dependency_links to ../../../build/mj_bridge/mj_bridge.egg-info/dependency_links.txt
+[2.704s] writing entry points to ../../../build/mj_bridge/mj_bridge.egg-info/entry_points.txt
+[2.704s] writing requirements to ../../../build/mj_bridge/mj_bridge.egg-info/requires.txt
+[2.705s] writing top-level names to ../../../build/mj_bridge/mj_bridge.egg-info/top_level.txt
+[2.706s] writing manifest file '../../../build/mj_bridge/mj_bridge.egg-info/SOURCES.txt'
+[2.733s] reading manifest file '../../../build/mj_bridge/mj_bridge.egg-info/SOURCES.txt'
+[2.733s] writing manifest file '../../../build/mj_bridge/mj_bridge.egg-info/SOURCES.txt'
+[2.733s] running build
+[2.733s] running build_py
+[2.733s] creating /home/aaa/robot/build/mj_bridge/build
+[2.733s] creating /home/aaa/robot/build/mj_bridge/build/lib
+[2.733s] creating /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.733s] copying mj_bridge/pick1.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.746s] copying mj_bridge/vlm_node2.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.748s] copying mj_bridge/virtual_camera.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.748s] copying mj_bridge/vlm_node.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.750s] copying mj_bridge/__init__.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.750s] copying mj_bridge/yolo_sam.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.750s] copying mj_bridge/mj_bridge2.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.751s] copying mj_bridge/mj_bridge3.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.751s] copying mj_bridge/mj_bridge.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.751s] copying mj_bridge/test_panda.py -> /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge
+[2.752s] running install
+[2.756s] running install_lib
+[2.760s] creating /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.760s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/pick1.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.760s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/vlm_node2.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.761s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/virtual_camera.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/vlm_node.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/__init__.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/yolo_sam.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/mj_bridge2.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/mj_bridge3.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/mj_bridge.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] copying /home/aaa/robot/build/mj_bridge/build/lib/mj_bridge/test_panda.py -> /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge
+[2.763s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/pick1.py to pick1.cpython-310.pyc
+[2.763s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/vlm_node2.py to vlm_node2.cpython-310.pyc
+[2.763s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/virtual_camera.py to virtual_camera.cpython-310.pyc
+[2.763s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/vlm_node.py to vlm_node.cpython-310.pyc
+[2.772s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/__init__.py to __init__.cpython-310.pyc
+[2.772s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/yolo_sam.py to yolo_sam.cpython-310.pyc
+[2.772s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/mj_bridge2.py to mj_bridge2.cpython-310.pyc
+[2.772s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/mj_bridge3.py to mj_bridge3.cpython-310.pyc
+[2.772s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/mj_bridge.py to mj_bridge.cpython-310.pyc
+[2.772s] byte-compiling /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge/test_panda.py to test_panda.cpython-310.pyc
+[2.773s] running install_data
+[2.773s] creating /home/aaa/robot/install/mj_bridge/share/ament_index
+[2.773s] creating /home/aaa/robot/install/mj_bridge/share/ament_index/resource_index
+[2.773s] creating /home/aaa/robot/install/mj_bridge/share/ament_index/resource_index/packages
+[2.773s] copying resource/mj_bridge -> /home/aaa/robot/install/mj_bridge/share/ament_index/resource_index/packages
+[2.774s] copying package.xml -> /home/aaa/robot/install/mj_bridge/share/mj_bridge
+[2.774s] running install_egg_info
+[2.779s] Copying ../../../build/mj_bridge/mj_bridge.egg-info to /home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages/mj_bridge-0.0.0-py3.10.egg-info
+[2.783s] running install_scripts
+[2.836s] Installing mj_bridge script to /home/aaa/robot/install/mj_bridge/lib/mj_bridge
+[2.836s] Installing pick_and_place script to /home/aaa/robot/install/mj_bridge/lib/mj_bridge
+[2.837s] writing list of installed files to '/home/aaa/robot/build/mj_bridge/install.log'
+[2.934s] Invoked command in '/home/aaa/robot/ros2_ws/src/mj_bridge' returned '0': PYTHONPATH=/home/aaa/robot/build/mj_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/mj_bridge build --build-base /home/aaa/robot/build/mj_bridge/build install --record /home/aaa/robot/build/mj_bridge/install.log --single-version-externally-managed install_data

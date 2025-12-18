@@ -1,0 +1,16 @@
+/home/aaa/robot/install/panda_pick/lib/panda_pick/pick_and_place_node
+/home/aaa/robot/install/panda_pick/share/ament_index/resource_index/package_run_dependencies/panda_pick
+/home/aaa/robot/install/panda_pick/share/ament_index/resource_index/parent_prefix_path/panda_pick
+/home/aaa/robot/install/panda_pick/share/panda_pick/environment/ament_prefix_path.sh
+/home/aaa/robot/install/panda_pick/share/panda_pick/environment/ament_prefix_path.dsv
+/home/aaa/robot/install/panda_pick/share/panda_pick/environment/path.sh
+/home/aaa/robot/install/panda_pick/share/panda_pick/environment/path.dsv
+/home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.bash
+/home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.sh
+/home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.zsh
+/home/aaa/robot/install/panda_pick/share/panda_pick/local_setup.dsv
+/home/aaa/robot/install/panda_pick/share/panda_pick/package.dsv
+/home/aaa/robot/install/panda_pick/share/ament_index/resource_index/packages/panda_pick
+/home/aaa/robot/install/panda_pick/share/panda_pick/cmake/panda_pickConfig.cmake
+/home/aaa/robot/install/panda_pick/share/panda_pick/cmake/panda_pickConfig-version.cmake
+/home/aaa/robot/install/panda_pick/share/panda_pick/package.xml

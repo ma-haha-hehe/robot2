@@ -1,0 +1,635 @@
+[0.408s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.409s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0xffff880926b0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff88092110>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff88092110>>)
+[0.970s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.973s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.973s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.973s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.973s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.973s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.974s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/aaa/robot'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.974s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.002s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extensions ['ignore', 'ignore_ament_install']
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'ignore'
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'ignore_ament_install'
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extensions ['colcon_pkg']
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'colcon_pkg'
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extensions ['colcon_meta']
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'colcon_meta'
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extensions ['ros']
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'ros'
+[1.023s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extensions ['cmake', 'python']
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'cmake'
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'python'
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extensions ['python_setup_py']
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(mj) by extension 'python_setup_py'
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extensions ['ignore', 'ignore_ament_install']
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'ignore'
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'ignore_ament_install'
+[1.025s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extensions ['colcon_pkg']
+[1.027s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'colcon_pkg'
+[1.027s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extensions ['colcon_meta']
+[1.027s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'colcon_meta'
+[1.027s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extensions ['ros']
+[1.027s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'ros'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extensions ['cmake', 'python']
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'cmake'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'python'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extensions ['python_setup_py']
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(models) by extension 'python_setup_py'
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extensions ['ignore', 'ignore_ament_install']
+[1.028s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'ignore'
+[1.031s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'ignore_ament_install'
+[1.033s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extensions ['colcon_pkg']
+[1.033s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'colcon_pkg'
+[1.033s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extensions ['colcon_meta']
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'colcon_meta'
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extensions ['ros']
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'ros'
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extensions ['cmake', 'python']
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'cmake'
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'python'
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extensions ['python_setup_py']
+[1.039s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda) by extension 'python_setup_py'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extensions ['ignore', 'ignore_ament_install']
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'ignore'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'ignore_ament_install'
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extensions ['colcon_pkg']
+[1.040s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'colcon_pkg'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extensions ['colcon_meta']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'colcon_meta'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extensions ['ros']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'ros'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extensions ['cmake', 'python']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'cmake'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'python'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extensions ['python_setup_py']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(models/franka_emika_panda/assets) by extension 'python_setup_py'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extensions ['ignore', 'ignore_ament_install']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'ignore'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'ignore_ament_install'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extensions ['colcon_pkg']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'colcon_pkg'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extensions ['colcon_meta']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'colcon_meta'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extensions ['ros']
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'ros'
+[1.042s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extensions ['cmake', 'python']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'cmake'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'python'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extensions ['python_setup_py']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo) by extension 'python_setup_py'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'ignore'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'ignore_ament_install'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extensions ['colcon_pkg']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'colcon_pkg'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extensions ['colcon_meta']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'colcon_meta'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extensions ['ros']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'ros'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extensions ['cmake', 'python']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'cmake'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'python'
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extensions ['python_setup_py']
+[1.043s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/__pycache__) by extension 'python_setup_py'
+[1.044s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/build) by extensions ['ignore', 'ignore_ament_install']
+[1.051s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/build) by extension 'ignore'
+[1.052s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/build) ignored
+[1.052s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/install) by extensions ['ignore', 'ignore_ament_install']
+[1.052s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/install) by extension 'ignore'
+[1.052s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/install) ignored
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/log) by extensions ['ignore', 'ignore_ament_install']
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/log) by extension 'ignore'
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(panda_demo/log) ignored
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extensions ['ignore', 'ignore_ament_install']
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'ignore'
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'ignore_ament_install'
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extensions ['colcon_pkg']
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'colcon_pkg'
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extensions ['colcon_meta']
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'colcon_meta'
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extensions ['ros']
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'ros'
+[1.054s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extensions ['cmake', 'python']
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'cmake'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'python'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extensions ['python_setup_py']
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(realsense) by extension 'python_setup_py'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['ignore', 'ignore_ament_install']
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'ignore'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'ignore_ament_install'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['colcon_pkg']
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'colcon_pkg'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['colcon_meta']
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'colcon_meta'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['ros']
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'ros'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['cmake', 'python']
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'cmake'
+[1.055s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'python'
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extensions ['python_setup_py']
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws) by extension 'python_setup_py'
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/build) by extensions ['ignore', 'ignore_ament_install']
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/build) by extension 'ignore'
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/build) ignored
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extensions ['ignore', 'ignore_ament_install']
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'ignore'
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'ignore_ament_install'
+[1.056s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extensions ['colcon_pkg']
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'colcon_pkg'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extensions ['colcon_meta']
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'colcon_meta'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extensions ['ros']
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'ros'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extensions ['cmake', 'python']
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'cmake'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'python'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extensions ['python_setup_py']
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach) by extension 'python_setup_py'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extensions ['ignore', 'ignore_ament_install']
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extension 'ignore'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extension 'ignore_ament_install'
+[1.058s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extensions ['colcon_pkg']
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extension 'colcon_pkg'
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extensions ['colcon_meta']
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extension 'colcon_meta'
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extensions ['ros']
+[1.059s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/executive_smach) by extension 'ros'
+[1.067s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/executive_smach/executive_smach' with type 'ros.ament_cmake' and name 'executive_smach'
+[1.068s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extensions ['ignore', 'ignore_ament_install']
+[1.068s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extension 'ignore'
+[1.068s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extension 'ignore_ament_install'
+[1.069s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extensions ['colcon_pkg']
+[1.069s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extension 'colcon_pkg'
+[1.069s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extensions ['colcon_meta']
+[1.069s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extension 'colcon_meta'
+[1.069s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extensions ['ros']
+[1.069s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach) by extension 'ros'
+[1.070s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/executive_smach/smach' with type 'ros.ament_python' and name 'smach'
+[1.070s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extensions ['ignore', 'ignore_ament_install']
+[1.070s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extension 'ignore'
+[1.070s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extension 'ignore_ament_install'
+[1.070s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extensions ['colcon_pkg']
+[1.070s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extension 'colcon_pkg'
+[1.070s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extensions ['colcon_meta']
+[1.070s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extension 'colcon_meta'
+[1.080s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extensions ['ros']
+[1.087s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_msgs) by extension 'ros'
+[1.089s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/executive_smach/smach_msgs' with type 'ros.ament_cmake' and name 'smach_msgs'
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extensions ['ignore', 'ignore_ament_install']
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extension 'ignore'
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extension 'ignore_ament_install'
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extensions ['colcon_pkg']
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extension 'colcon_pkg'
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extensions ['colcon_meta']
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extension 'colcon_meta'
+[1.090s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extensions ['ros']
+[1.091s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/executive_smach/smach_ros) by extension 'ros'
+[1.091s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/executive_smach/smach_ros' with type 'ros.ament_python' and name 'smach_ros'
+[1.092s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/install) by extensions ['ignore', 'ignore_ament_install']
+[1.092s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/install) by extension 'ignore'
+[1.092s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/install) ignored
+[1.092s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/log) by extensions ['ignore', 'ignore_ament_install']
+[1.092s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/log) by extension 'ignore'
+[1.092s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/log) ignored
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'ignore'
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'ignore_ament_install'
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['colcon_pkg']
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'colcon_pkg'
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['colcon_meta']
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'colcon_meta'
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['ros']
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'ros'
+[1.093s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['cmake', 'python']
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'cmake'
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'python'
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extensions ['python_setup_py']
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src) by extension 'python_setup_py'
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/build) by extensions ['ignore', 'ignore_ament_install']
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/build) by extension 'ignore'
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/build) ignored
+[1.094s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/install) by extensions ['ignore', 'ignore_ament_install']
+[1.095s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/install) by extension 'ignore'
+[1.095s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/install) ignored
+[1.095s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/log) by extensions ['ignore', 'ignore_ament_install']
+[1.095s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/log) by extension 'ignore'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/log) ignored
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extensions ['ignore', 'ignore_ament_install']
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extension 'ignore'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extension 'ignore_ament_install'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extensions ['colcon_pkg']
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extension 'colcon_pkg'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extensions ['colcon_meta']
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extension 'colcon_meta'
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extensions ['ros']
+[1.096s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/mj_bridge) by extension 'ros'
+[1.098s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/src/mj_bridge' with type 'ros.ament_python' and name 'mj_bridge'
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extensions ['ignore', 'ignore_ament_install']
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extension 'ignore'
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extension 'ignore_ament_install'
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extensions ['colcon_pkg']
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extension 'colcon_pkg'
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extensions ['colcon_meta']
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extension 'colcon_meta'
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extensions ['ros']
+[1.098s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/panda_pick) by extension 'ros'
+[1.100s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/src/panda_pick' with type 'ros.ament_cmake' and name 'panda_pick'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extensions ['ignore', 'ignore_ament_install']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extension 'ignore'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extension 'ignore_ament_install'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extensions ['colcon_pkg']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extension 'colcon_pkg'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extensions ['colcon_meta']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extension 'colcon_meta'
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extensions ['ros']
+[1.101s] Level 1:colcon.colcon_core.package_identification:_identify(ros2_ws/src/smach_demo) by extension 'ros'
+[1.103s] DEBUG:colcon.colcon_core.package_identification:Package 'ros2_ws/src/smach_demo' with type 'ros.ament_python' and name 'smach_demo'
+[1.103s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.103s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.103s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.103s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.103s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.210s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.231s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.237s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/aaa/robot/ros2_ws/install
+[1.237s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/aaa/robot/ros2_ws/src/install
+[1.238s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 363 installed packages in /opt/ros/humble
+[1.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.432s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'cmake_args' from command line to 'None'
+[1.439s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'cmake_target' from command line to 'None'
+[1.440s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.458s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'cmake_clean_cache' from command line to 'False'
+[1.458s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'cmake_clean_first' from command line to 'False'
+[1.458s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'cmake_force_configure' from command line to 'False'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'ament_cmake_args' from command line to 'None'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'catkin_cmake_args' from command line to 'None'
+[1.459s] Level 5:colcon.colcon_core.verb:set package 'mj_bridge' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.460s] DEBUG:colcon.colcon_core.verb:Building package 'mj_bridge' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aaa/robot/build/mj_bridge', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aaa/robot/install/mj_bridge', 'merge_install': False, 'path': '/home/aaa/robot/ros2_ws/src/mj_bridge', 'symlink_install': False, 'test_result_base': None}
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'cmake_args' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'cmake_target' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'cmake_clean_cache' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'cmake_clean_first' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'cmake_force_configure' from command line to 'False'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'ament_cmake_args' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'catkin_cmake_args' from command line to 'None'
+[1.460s] Level 5:colcon.colcon_core.verb:set package 'panda_pick' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.460s] DEBUG:colcon.colcon_core.verb:Building package 'panda_pick' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aaa/robot/build/panda_pick', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aaa/robot/install/panda_pick', 'merge_install': False, 'path': '/home/aaa/robot/ros2_ws/src/panda_pick', 'symlink_install': False, 'test_result_base': None}
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'cmake_args' from command line to 'None'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'cmake_target' from command line to 'None'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'cmake_clean_cache' from command line to 'False'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'cmake_clean_first' from command line to 'False'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'cmake_force_configure' from command line to 'False'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'ament_cmake_args' from command line to 'None'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'catkin_cmake_args' from command line to 'None'
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.461s] DEBUG:colcon.colcon_core.verb:Building package 'smach' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aaa/robot/build/smach', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aaa/robot/install/smach', 'merge_install': False, 'path': '/home/aaa/robot/ros2_ws/executive_smach/smach', 'symlink_install': False, 'test_result_base': None}
+[1.461s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'cmake_args' from command line to 'None'
+[1.463s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'cmake_target' from command line to 'None'
+[1.463s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.463s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'cmake_clean_cache' from command line to 'False'
+[1.464s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'cmake_clean_first' from command line to 'False'
+[1.464s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'cmake_force_configure' from command line to 'False'
+[1.464s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'ament_cmake_args' from command line to 'None'
+[1.464s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'catkin_cmake_args' from command line to 'None'
+[1.464s] Level 5:colcon.colcon_core.verb:set package 'smach_demo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.466s] DEBUG:colcon.colcon_core.verb:Building package 'smach_demo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aaa/robot/build/smach_demo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aaa/robot/install/smach_demo', 'merge_install': False, 'path': '/home/aaa/robot/ros2_ws/src/smach_demo', 'symlink_install': False, 'test_result_base': None}
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'cmake_args' from command line to 'None'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'cmake_target' from command line to 'None'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.467s] DEBUG:colcon.colcon_core.verb:Building package 'smach_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aaa/robot/build/smach_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aaa/robot/install/smach_msgs', 'merge_install': False, 'path': '/home/aaa/robot/ros2_ws/executive_smach/smach_msgs', 'symlink_install': False, 'test_result_base': None}
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'cmake_args' from command line to 'None'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'cmake_target' from command line to 'None'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'cmake_clean_cache' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'cmake_clean_first' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'cmake_force_configure' from command line to 'False'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'ament_cmake_args' from command line to 'None'
+[1.467s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'catkin_cmake_args' from command line to 'None'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'smach_ros' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.468s] DEBUG:colcon.colcon_core.verb:Building package 'smach_ros' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aaa/robot/build/smach_ros', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aaa/robot/install/smach_ros', 'merge_install': False, 'path': '/home/aaa/robot/ros2_ws/executive_smach/smach_ros', 'symlink_install': False, 'test_result_base': None}
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'cmake_args' from command line to 'None'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'cmake_target' from command line to 'None'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'cmake_clean_cache' from command line to 'False'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'cmake_clean_first' from command line to 'False'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'cmake_force_configure' from command line to 'False'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'ament_cmake_args' from command line to 'None'
+[1.468s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'catkin_cmake_args' from command line to 'None'
+[1.470s] Level 5:colcon.colcon_core.verb:set package 'executive_smach' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.470s] DEBUG:colcon.colcon_core.verb:Building package 'executive_smach' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/aaa/robot/build/executive_smach', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/aaa/robot/install/executive_smach', 'merge_install': False, 'path': '/home/aaa/robot/ros2_ws/executive_smach/executive_smach', 'symlink_install': False, 'test_result_base': None}
+[1.470s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.504s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.504s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/aaa/robot/ros2_ws/executive_smach/smach' with build type 'ament_python'
+[1.504s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach', 'ament_prefix_path')
+[1.506s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.506s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach/share/smach/hook/ament_prefix_path.ps1'
+[1.508s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach/share/smach/hook/ament_prefix_path.dsv'
+[1.511s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach/share/smach/hook/ament_prefix_path.sh'
+[1.513s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.514s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.555s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aaa/robot/ros2_ws/executive_smach/smach_msgs' with build type 'ament_cmake'
+[1.555s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aaa/robot/ros2_ws/executive_smach/smach_msgs'
+[1.556s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.556s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.284s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/aaa/robot/ros2_ws/executive_smach/smach'
+[2.284s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.284s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.304s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/smach_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ros2_ws/executive_smach/smach_msgs -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/smach_msgs
+[3.654s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/ros2_ws/executive_smach/smach': PYTHONPATH=/home/aaa/robot/build/smach/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach build --build-base /home/aaa/robot/build/smach/build install --record /home/aaa/robot/build/smach/install.log --install-scripts $base/lib/smach --single-version-externally-managed install_data
+[4.648s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/ros2_ws/executive_smach/smach' returned '0': PYTHONPATH=/home/aaa/robot/build/smach/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach build --build-base /home/aaa/robot/build/smach/build install --record /home/aaa/robot/build/smach/install.log --install-scripts $base/lib/smach --single-version-externally-managed install_data
+[4.652s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach' for CMake module files
+[4.652s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach' for CMake config files
+[4.653s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach/lib'
+[4.653s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach/bin'
+[4.653s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach/lib/pkgconfig/smach.pc'
+[4.653s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach/lib/python3.10/site-packages'
+[4.653s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach', 'pythonpath')
+[4.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach/share/smach/hook/pythonpath.ps1'
+[4.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach/share/smach/hook/pythonpath.dsv'
+[4.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach/share/smach/hook/pythonpath.sh'
+[4.654s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach/bin'
+[4.654s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smach)
+[4.654s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach/share/smach/package.ps1'
+[4.657s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/smach/share/smach/package.dsv'
+[4.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach/share/smach/package.sh'
+[4.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach/share/smach/package.bash'
+[4.659s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach/share/smach/package.zsh'
+[4.659s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/smach/share/colcon-core/packages/smach)
+[4.660s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/aaa/robot/ros2_ws/src/mj_bridge' with build type 'ament_python'
+[4.660s] Level 1:colcon.colcon_core.shell:create_environment_hook('mj_bridge', 'ament_prefix_path')
+[4.660s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/mj_bridge/share/mj_bridge/hook/ament_prefix_path.ps1'
+[4.660s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/mj_bridge/share/mj_bridge/hook/ament_prefix_path.dsv'
+[4.661s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/mj_bridge/share/mj_bridge/hook/ament_prefix_path.sh'
+[4.661s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.661s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[5.477s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/aaa/robot/ros2_ws/src/mj_bridge'
+[5.478s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[5.478s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[6.660s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/ros2_ws/src/mj_bridge': PYTHONPATH=/home/aaa/robot/build/mj_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/mj_bridge build --build-base /home/aaa/robot/build/mj_bridge/build install --record /home/aaa/robot/build/mj_bridge/install.log --single-version-externally-managed install_data
+[7.592s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/mj_bridge' for CMake module files
+[7.592s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/mj_bridge' for CMake config files
+[7.592s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/mj_bridge/lib'
+[7.592s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/mj_bridge/bin'
+[7.592s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/mj_bridge/lib/pkgconfig/mj_bridge.pc'
+[7.592s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages'
+[7.592s] Level 1:colcon.colcon_core.shell:create_environment_hook('mj_bridge', 'pythonpath')
+[7.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/mj_bridge/share/mj_bridge/hook/pythonpath.ps1'
+[7.593s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/mj_bridge/share/mj_bridge/hook/pythonpath.dsv'
+[7.593s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/mj_bridge/share/mj_bridge/hook/pythonpath.sh'
+[7.593s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/mj_bridge/bin'
+[7.593s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mj_bridge)
+[7.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/mj_bridge/share/mj_bridge/package.ps1'
+[7.593s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/mj_bridge/share/mj_bridge/package.dsv'
+[7.594s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/ros2_ws/src/mj_bridge' returned '0': PYTHONPATH=/home/aaa/robot/build/mj_bridge/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/mj_bridge/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/mj_bridge build --build-base /home/aaa/robot/build/mj_bridge/build install --record /home/aaa/robot/build/mj_bridge/install.log --single-version-externally-managed install_data
+[7.594s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/mj_bridge/share/mj_bridge/package.sh'
+[7.595s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/mj_bridge/share/mj_bridge/package.bash'
+[7.595s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/mj_bridge/share/mj_bridge/package.zsh'
+[7.595s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/mj_bridge/share/colcon-core/packages/mj_bridge)
+[7.596s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aaa/robot/ros2_ws/src/panda_pick' with build type 'ament_cmake'
+[7.596s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aaa/robot/ros2_ws/src/panda_pick'
+[7.596s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.596s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.652s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/panda_pick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ros2_ws/src/panda_pick -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/panda_pick
+[8.572s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/smach_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ros2_ws/executive_smach/smach_msgs -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/smach_msgs
+[8.572s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/smach_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/build/smach_msgs -- -j2 -l2
+[16.147s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/panda_pick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake /home/aaa/robot/ros2_ws/src/panda_pick -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/panda_pick
+[16.147s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/panda_pick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/build/panda_pick -- -j2 -l2
+[48.518s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/smach_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/build/smach_msgs -- -j2 -l2
+[48.580s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/smach_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/build/smach_msgs
+[48.828s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smach_msgs)
+[48.829s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs' for CMake module files
+[48.829s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs' for CMake config files
+[48.829s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_msgs', 'cmake_prefix_path')
+[48.829s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/cmake_prefix_path.ps1'
+[48.830s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/smach_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/build/smach_msgs
+[48.831s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/cmake_prefix_path.dsv'
+[48.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/cmake_prefix_path.sh'
+[48.832s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/lib'
+[48.832s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_msgs', 'ld_library_path_lib')
+[48.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/ld_library_path_lib.ps1'
+[48.832s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/ld_library_path_lib.dsv'
+[48.832s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/ld_library_path_lib.sh'
+[48.832s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/bin'
+[48.832s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/lib/pkgconfig/smach_msgs.pc'
+[48.833s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/lib/python3.10/site-packages'
+[48.833s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/bin'
+[48.833s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.ps1'
+[48.834s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.dsv'
+[48.834s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.sh'
+[48.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.bash'
+[48.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.zsh'
+[48.837s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/smach_msgs/share/colcon-core/packages/smach_msgs)
+[48.837s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smach_msgs)
+[48.837s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs' for CMake module files
+[48.837s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs' for CMake config files
+[48.838s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_msgs', 'cmake_prefix_path')
+[48.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/cmake_prefix_path.ps1'
+[48.838s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/cmake_prefix_path.dsv'
+[48.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/cmake_prefix_path.sh'
+[48.838s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/lib'
+[48.838s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_msgs', 'ld_library_path_lib')
+[48.839s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/ld_library_path_lib.ps1'
+[48.843s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/ld_library_path_lib.dsv'
+[48.844s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_msgs/share/smach_msgs/hook/ld_library_path_lib.sh'
+[48.844s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/bin'
+[48.844s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/lib/pkgconfig/smach_msgs.pc'
+[48.844s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/lib/python3.10/site-packages'
+[48.844s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_msgs/bin'
+[48.844s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.ps1'
+[48.848s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.dsv'
+[48.848s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.sh'
+[48.850s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.bash'
+[48.850s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_msgs/share/smach_msgs/package.zsh'
+[48.850s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/smach_msgs/share/colcon-core/packages/smach_msgs)
+[48.852s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/aaa/robot/ros2_ws/executive_smach/smach_ros' with build type 'ament_python'
+[48.853s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_ros', 'ament_prefix_path')
+[48.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_ros/share/smach_ros/hook/ament_prefix_path.ps1'
+[48.853s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_ros/share/smach_ros/hook/ament_prefix_path.dsv'
+[48.853s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_ros/share/smach_ros/hook/ament_prefix_path.sh'
+[48.854s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[48.854s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[49.859s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/aaa/robot/ros2_ws/executive_smach/smach_ros'
+[49.860s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[49.860s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[49.897s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/panda_pick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --build /home/aaa/robot/build/panda_pick -- -j2 -l2
+[49.903s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/panda_pick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/build/panda_pick
+[49.950s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_pick)
+[49.950s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick' for CMake module files
+[49.950s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick' for CMake config files
+[49.950s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_pick', 'cmake_prefix_path')
+[49.951s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/panda_pick/share/panda_pick/hook/cmake_prefix_path.ps1'
+[49.951s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/panda_pick/share/panda_pick/hook/cmake_prefix_path.dsv'
+[49.951s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/panda_pick/share/panda_pick/hook/cmake_prefix_path.sh'
+[49.951s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/lib'
+[49.951s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/bin'
+[49.951s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/lib/pkgconfig/panda_pick.pc'
+[49.951s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/lib/python3.10/site-packages'
+[49.952s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/bin'
+[49.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.ps1'
+[49.952s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/panda_pick/share/panda_pick/package.dsv'
+[49.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.sh'
+[49.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.bash'
+[49.952s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.zsh'
+[49.952s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/panda_pick/share/colcon-core/packages/panda_pick)
+[49.953s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_pick)
+[49.953s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick' for CMake module files
+[49.953s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick' for CMake config files
+[49.953s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_pick', 'cmake_prefix_path')
+[49.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/panda_pick/share/panda_pick/hook/cmake_prefix_path.ps1'
+[49.953s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/panda_pick/share/panda_pick/hook/cmake_prefix_path.dsv'
+[49.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/panda_pick/share/panda_pick/hook/cmake_prefix_path.sh'
+[49.954s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/panda_pick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble /usr/bin/cmake --install /home/aaa/robot/build/panda_pick
+[49.954s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/lib'
+[49.955s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/bin'
+[49.955s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/lib/pkgconfig/panda_pick.pc'
+[49.955s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/lib/python3.10/site-packages'
+[49.955s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/panda_pick/bin'
+[49.955s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.ps1'
+[49.955s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/panda_pick/share/panda_pick/package.dsv'
+[49.955s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.sh'
+[49.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.bash'
+[49.956s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/panda_pick/share/panda_pick/package.zsh'
+[49.956s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/panda_pick/share/colcon-core/packages/panda_pick)
+[49.956s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/aaa/robot/ros2_ws/src/smach_demo' with build type 'ament_python'
+[49.956s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_demo', 'ament_prefix_path')
+[49.957s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_demo/share/smach_demo/hook/ament_prefix_path.ps1'
+[49.957s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_demo/share/smach_demo/hook/ament_prefix_path.dsv'
+[49.957s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_demo/share/smach_demo/hook/ament_prefix_path.sh'
+[49.957s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[49.957s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[50.857s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/aaa/robot/ros2_ws/src/smach_demo'
+[50.857s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[50.857s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[51.364s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/ros2_ws/executive_smach/smach_ros': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/build/smach_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_ros build --build-base /home/aaa/robot/build/smach_ros/build install --record /home/aaa/robot/build/smach_ros/install.log --install-scripts $base/lib/smach_ros --single-version-externally-managed install_data
+[51.932s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/ros2_ws/src/smach_demo': PYTHONPATH=/home/aaa/robot/build/smach_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_demo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_demo build --build-base /home/aaa/robot/build/smach_demo/build install --record /home/aaa/robot/build/smach_demo/install.log --single-version-externally-managed install_data
+[52.160s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_ros' for CMake module files
+[52.161s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_ros' for CMake config files
+[52.161s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_ros/lib'
+[52.161s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_ros/bin'
+[52.161s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_ros/lib/pkgconfig/smach_ros.pc'
+[52.161s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages'
+[52.161s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_ros', 'pythonpath')
+[52.161s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_ros/share/smach_ros/hook/pythonpath.ps1'
+[52.162s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_ros/share/smach_ros/hook/pythonpath.dsv'
+[52.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_ros/share/smach_ros/hook/pythonpath.sh'
+[52.162s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_ros/bin'
+[52.162s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smach_ros)
+[52.162s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_ros/share/smach_ros/package.ps1'
+[52.162s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/smach_ros/share/smach_ros/package.dsv'
+[52.162s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_ros/share/smach_ros/package.sh'
+[52.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_ros/share/smach_ros/package.bash'
+[52.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_ros/share/smach_ros/package.zsh'
+[52.163s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/smach_ros/share/colcon-core/packages/smach_ros)
+[52.163s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/aaa/robot/ros2_ws/executive_smach/executive_smach' with build type 'ament_cmake'
+[52.163s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/aaa/robot/ros2_ws/executive_smach/executive_smach'
+[52.163s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[52.163s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[52.163s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/ros2_ws/executive_smach/smach_ros' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/build/smach_ros/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_ros build --build-base /home/aaa/robot/build/smach_ros/build install --record /home/aaa/robot/build/smach_ros/install.log --install-scripts $base/lib/smach_ros --single-version-externally-managed install_data
+[52.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/executive_smach': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/aaa/robot/ros2_ws/executive_smach/executive_smach -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/executive_smach
+[52.816s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_demo' for CMake module files
+[52.816s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_demo' for CMake config files
+[52.817s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_demo/lib'
+[52.817s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_demo/bin'
+[52.817s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_demo/lib/pkgconfig/smach_demo.pc'
+[52.817s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_demo/lib/python3.10/site-packages'
+[52.817s] Level 1:colcon.colcon_core.shell:create_environment_hook('smach_demo', 'pythonpath')
+[52.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_demo/share/smach_demo/hook/pythonpath.ps1'
+[52.817s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/smach_demo/share/smach_demo/hook/pythonpath.dsv'
+[52.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/smach_demo/share/smach_demo/hook/pythonpath.sh'
+[52.818s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/smach_demo/bin'
+[52.818s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(smach_demo)
+[52.818s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_demo/share/smach_demo/package.ps1'
+[52.818s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/ros2_ws/src/smach_demo' returned '0': PYTHONPATH=/home/aaa/robot/build/smach_demo/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aaa/robot/install/smach_demo/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/smach_demo build --build-base /home/aaa/robot/build/smach_demo/build install --record /home/aaa/robot/build/smach_demo/install.log --single-version-externally-managed install_data
+[52.818s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/smach_demo/share/smach_demo/package.dsv'
+[52.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_demo/share/smach_demo/package.sh'
+[52.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_demo/share/smach_demo/package.bash'
+[52.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/smach_demo/share/smach_demo/package.zsh'
+[52.819s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/smach_demo/share/colcon-core/packages/smach_demo)
+[55.192s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/executive_smach' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/aaa/robot/ros2_ws/executive_smach/executive_smach -DCMAKE_INSTALL_PREFIX=/home/aaa/robot/install/executive_smach
+[55.192s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/executive_smach': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aaa/robot/build/executive_smach -- -j2 -l2
+[55.380s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/executive_smach' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/aaa/robot/build/executive_smach -- -j2 -l2
+[55.380s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/aaa/robot/build/executive_smach': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aaa/robot/build/executive_smach
+[55.433s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(executive_smach)
+[55.433s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach' for CMake module files
+[55.433s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/aaa/robot/build/executive_smach' returned '0': AMENT_PREFIX_PATH=/home/aaa/robot/install/smach_ros:/home/aaa/robot/install/smach_msgs:/home/aaa/robot/install/smach:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/aaa/robot/install/smach_msgs:/home/aaa/robot/ros2_ws/install/executive_smach:/home/aaa/robot/ros2_ws/install/smach_msgs:/home/aaa/robot/ros2_ws/install/smach_ros:/home/aaa/robot/ros2_ws/install/smach_demo:/home/aaa/robot/ros2_ws/install/smach:/home/aaa/robot/ros2_ws/install/mj_bridge:/home/aaa/robot/ros2_ws/src/install/smach_demo:/home/aaa/robot/ros2_ws/src/install/mj_bridge:/opt/ros/humble LD_LIBRARY_PATH=/home/aaa/robot/install/smach_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/aaa/robot/install/smach_ros/lib/python3.10/site-packages:/home/aaa/robot/install/smach_msgs/local/lib/python3.10/dist-packages:/home/aaa/robot/install/smach/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/aaa/robot/build/executive_smach
+[55.434s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach' for CMake config files
+[55.434s] Level 1:colcon.colcon_core.shell:create_environment_hook('executive_smach', 'cmake_prefix_path')
+[55.434s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/executive_smach/share/executive_smach/hook/cmake_prefix_path.ps1'
+[55.434s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/executive_smach/share/executive_smach/hook/cmake_prefix_path.dsv'
+[55.434s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/executive_smach/share/executive_smach/hook/cmake_prefix_path.sh'
+[55.434s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/bin'
+[55.434s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/lib/pkgconfig/executive_smach.pc'
+[55.435s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/lib/python3.10/site-packages'
+[55.435s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/bin'
+[55.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.ps1'
+[55.435s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/executive_smach/share/executive_smach/package.dsv'
+[55.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.sh'
+[55.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.bash'
+[55.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.zsh'
+[55.436s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/executive_smach/share/colcon-core/packages/executive_smach)
+[55.436s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(executive_smach)
+[55.436s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach' for CMake module files
+[55.436s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach' for CMake config files
+[55.436s] Level 1:colcon.colcon_core.shell:create_environment_hook('executive_smach', 'cmake_prefix_path')
+[55.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/executive_smach/share/executive_smach/hook/cmake_prefix_path.ps1'
+[55.436s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/aaa/robot/install/executive_smach/share/executive_smach/hook/cmake_prefix_path.dsv'
+[55.437s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/aaa/robot/install/executive_smach/share/executive_smach/hook/cmake_prefix_path.sh'
+[55.437s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/bin'
+[55.437s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/lib/pkgconfig/executive_smach.pc'
+[55.437s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/lib/python3.10/site-packages'
+[55.437s] Level 1:colcon.colcon_core.environment:checking '/home/aaa/robot/install/executive_smach/bin'
+[55.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.ps1'
+[55.437s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/aaa/robot/install/executive_smach/share/executive_smach/package.dsv'
+[55.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.sh'
+[55.438s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.bash'
+[55.438s] INFO:colcon.colcon_core.shell:Creating package script '/home/aaa/robot/install/executive_smach/share/executive_smach/package.zsh'
+[55.438s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/aaa/robot/install/executive_smach/share/colcon-core/packages/executive_smach)
+[55.438s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[55.439s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[55.439s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[55.439s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[55.474s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[55.474s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[55.474s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[55.541s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[55.542s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aaa/robot/install/local_setup.ps1'
+[55.543s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/aaa/robot/install/_local_setup_util_ps1.py'
+[55.544s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aaa/robot/install/setup.ps1'
+[55.544s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aaa/robot/install/local_setup.sh'
+[55.545s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/aaa/robot/install/_local_setup_util_sh.py'
+[55.545s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aaa/robot/install/setup.sh'
+[55.547s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aaa/robot/install/local_setup.bash'
+[55.552s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aaa/robot/install/setup.bash'
+[55.568s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/aaa/robot/install/local_setup.zsh'
+[55.570s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/aaa/robot/install/setup.zsh'
